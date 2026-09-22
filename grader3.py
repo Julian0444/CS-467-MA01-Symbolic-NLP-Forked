@@ -6,7 +6,7 @@ CS 467 — MA01 Part 3 autograder.
     python3 grader3.py -v       show every failure
 
 resolve_identities is checked here against the worked example that ships with
-the assignment. Your final grade uses the full address list.
+the assignment. Your final grade uses a held-out set of addresses.
 """
 
 import json
@@ -18,7 +18,7 @@ from _common import (brief, Score, load_answers, load_student, parse_args,
                      require_python)
 
 require_python()
-args = parse_args(default_data="Part3", default_answers="answers")
+args = parse_args(default_data="data/part3", default_answers="answers")
 part3 = load_student("part3", ["edit_distance", "within_k", "normalize",
                                "resolve_identities"])
 score = Score(verbose=args.verbose)

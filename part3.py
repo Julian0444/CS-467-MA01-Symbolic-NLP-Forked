@@ -1,72 +1,45 @@
 """
 CS 467 — MA01 Part 3: Measuring sameness
 
-Complete the four functions marked TODO.
-
-edit_distance must be written from scratch.
+Complete the four functions marked TODO. See the assignment spec, Part 3.
 
 Check your work with:   python3 grader3.py
 """
 
-import sys
-from pathlib import Path
-
-if sys.version_info < (3, 8):
-    sys.exit("Python 3.8 or later is required.")
-
-import nltk
 from nltk.stem import PorterStemmer, WordNetLemmatizer
 
-_STEMMER = PorterStemmer()
-_LEMMATIZER = WordNetLemmatizer()
 
+# --------------------------------------------------------------------------
+# PROVIDED — use these in normalize
+# --------------------------------------------------------------------------
+
+_STEMMER = PorterStemmer()          # _STEMMER.stem(word)
+_LEMMATIZER = WordNetLemmatizer()   # _LEMMATIZER.lemmatize(word, pos)
+
+
+# --------------------------------------------------------------------------
+# TODO — your work starts here
+# --------------------------------------------------------------------------
 
 def edit_distance(src, tgt):
-    """
-    Return the Levenshtein distance between two strings: the fewest
-    single-character insertions, deletions and substitutions that turn
-    src into tgt.
-
-    """
+    """Return the Levenshtein distance between src and tgt."""
     # TODO: implement
     raise NotImplementedError
 
 
 def within_k(word, candidates, k):
-    """
-    Return every candidate within edit distance k of word, sorted by
-    distance and then alphabetically.
-
-    """
+    """Return the candidates within edit distance k of word, closest first."""
     # TODO: implement
     raise NotImplementedError
 
 
 def normalize(word, strategy, pos="n"):
-    """
-    Reduce a word to a form that related words also reduce to.
-
-    strategy: "none"  lowercase only
-              "stem"  Porter stemmer      (_STEMMER.stem)
-              "lemma" WordNet lemmatizer  (_LEMMATIZER.lemmatize)
-    pos:      "n" noun, "v" verb, "a" adjective. Only "lemma" uses it.
-    """
+    """Return word reduced by strategy: "none", "stem" or "lemma"."""
     # TODO: implement
     raise NotImplementedError
 
 
 def resolve_identities(addresses, display_names):
-    """
-    Group email addresses by the person they belong to.
-
-    addresses:     list of addresses to group
-    display_names: {address: name from the X-From header}. Some addresses
-                   are missing from this dict.
-
-    Return {longest_address_in_group: sorted list of that group's addresses}.
-    Every input address lands in exactly one group, including people who
-    only have one.
-
-    """
+    """Return {longest_address: sorted list of addresses}, one entry per person."""
     # TODO: implement
     raise NotImplementedError

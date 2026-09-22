@@ -11,7 +11,7 @@ Your final grade is computed on a verb list you have not seen.
 from _common import brief, Score, load_answers, load_student, parse_args, require_python
 
 require_python()
-args = parse_args(default_data="data", default_answers="answers")
+args = parse_args(default_answers="answers")
 part2 = load_student("part2", ["preterite"])
 rows = load_answers(args.answers, "part2.json")
 
