@@ -1,0 +1,80 @@
+name: Smoke check
+
+# Confirms a submission loads and runs. It does NOT check correctness:
+# a green check here means "this code executes", not "this code is right".
+# Grading happens separately, against data that is not in this repository.
+
+on:
+  push:
+    paths:
+      - 'part1.py'
+      - 'part2.py'
+      - 'part3.py'
+      - 'part4.py'
+      - '.github/**'
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install nltk
+        run: pip install 'nltk==3.10.3'   # the version the graders were verified against
+
+      # The corpora are a fixed ~30MB that never change. Caching them keeps
+      # every run off NLTK's download server, which is the flakiest thing in
+      # this workflow.
+      - name: Cache NLTK data
+        id: nltk-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/nltk_data
+          key: nltk-wordnet-omw-words-v1
+
+      - name: Download NLTK data
+        if: steps.nltk-cache.outputs.cache-hit != 'true'
+        env:
+          NLTK_ALLOW_PROXIED_URLOPEN: '1'
+        run: |
+          for attempt in 1 2 3; do
+            python3 -c "import nltk, sys; sys.exit(0 if all(nltk.download(p) for p in ['wordnet','omw-1.4','words']) else 1)" && exit 0
+            echo "nltk download failed (attempt $attempt); retrying in 15s"
+            sleep 15
+          done
+          echo "::error::NLTK data could not be downloaded after 3 attempts."
+          exit 1
+
+      - name: Check files import and expose the graded functions
+        run: python3 .github/smoke_check.py
+
+      # Each grader exits 0 whatever it scores, and non-zero only when the
+      # submission cannot be loaded or a function is missing. So a low score
+      # is green here, by design.
+      - name: Run the autograders
+        run: |
+          status=0
+          for n in 1 2 3 4; do
+            echo "::group::grader$n.py"
+            python3 "grader$n.py" || { echo "::error::grader$n.py exited non-zero"; status=1; }
+            echo "::endgroup::"
+          done
+          exit $status
+
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "### Smoke check"
+            echo ""
+            echo "A green check means your code **runs**. It does not mean your answers are correct."
+            echo "Run the autograders locally and read their per-function scores."
+          } >> "$GITHUB_STEP_SUMMARY"

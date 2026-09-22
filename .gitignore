@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Backup / scratch files
+*.bak
+*.bak2
+*.orig
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# NLTK data — not committed
+nltk_data/
+
+# Never let raw source data end up in this repo
+maildir/
+enron_mail*.tar.gz
+*.tar.gz

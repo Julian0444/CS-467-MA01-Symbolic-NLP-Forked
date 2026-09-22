@@ -1,0 +1,5006 @@
+[
+ {
+  "verb": "abort",
+  "stress": "final",
+  "preterite": "aborted",
+  "reference": "aborted"
+ },
+ {
+  "verb": "access",
+  "stress": "final",
+  "preterite": "accessed",
+  "reference": "accessed"
+ },
+ {
+  "verb": "ache",
+  "stress": "final",
+  "preterite": "ached",
+  "reference": "ached"
+ },
+ {
+  "verb": "acknowledge",
+  "stress": "nonfinal",
+  "preterite": "acknowledged",
+  "reference": "acknowledged"
+ },
+ {
+  "verb": "add",
+  "stress": "final",
+  "preterite": "added",
+  "reference": "added"
+ },
+ {
+  "verb": "address",
+  "stress": "final",
+  "preterite": "addressed",
+  "reference": "addressed"
+ },
+ {
+  "verb": "adhere",
+  "stress": "final",
+  "preterite": "adhered",
+  "reference": "adhered"
+ },
+ {
+  "verb": "admire",
+  "stress": "final",
+  "preterite": "admired",
+  "reference": "admired"
+ },
+ {
+  "verb": "admit",
+  "stress": "final",
+  "preterite": "admitted",
+  "reference": "admitted"
+ },
+ {
+  "verb": "advantage",
+  "stress": "nonfinal",
+  "preterite": "advantaged",
+  "reference": "advantaged"
+ },
+ {
+  "verb": "alibi",
+  "stress": "final",
+  "preterite": "alibied",
+  "reference": "alibied"
+ },
+ {
+  "verb": "alight",
+  "stress": "final",
+  "preterite": "alighted",
+  "reference": "alighted"
+ },
+ {
+  "verb": "allege",
+  "stress": "final",
+  "preterite": "alleged",
+  "reference": "alleged"
+ },
+ {
+  "verb": "alligator",
+  "stress": "nonfinal",
+  "preterite": "alligatored",
+  "reference": "alligatored"
+ },
+ {
+  "verb": "allocate",
+  "stress": "final",
+  "preterite": "allocated",
+  "reference": "allocated"
+ },
+ {
+  "verb": "allowance",
+  "stress": "nonfinal",
+  "preterite": "allowanced",
+  "reference": "allowanced"
+ },
+ {
+  "verb": "ally",
+  "stress": "nonfinal",
+  "preterite": "allied",
+  "reference": "allied"
+ },
+ {
+  "verb": "alternate",
+  "stress": "nonfinal",
+  "preterite": "alternated",
+  "reference": "alternated"
+ },
+ {
+  "verb": "amuse",
+  "stress": "final",
+  "preterite": "amused",
+  "reference": "amused"
+ },
+ {
+  "verb": "animate",
+  "stress": "nonfinal",
+  "preterite": "animated",
+  "reference": "animated"
+ },
+ {
+  "verb": "announce",
+  "stress": "final",
+  "preterite": "announced",
+  "reference": "announced"
+ },
+ {
+  "verb": "answer",
+  "stress": "nonfinal",
+  "preterite": "answered",
+  "reference": "answered"
+ },
+ {
+  "verb": "applaud",
+  "stress": "final",
+  "preterite": "applauded",
+  "reference": "applauded"
+ },
+ {
+  "verb": "appropriate",
+  "stress": "nonfinal",
+  "preterite": "appropriated",
+  "reference": "appropriated"
+ },
+ {
+  "verb": "approximate",
+  "stress": "nonfinal",
+  "preterite": "approximated",
+  "reference": "approximated"
+ },
+ {
+  "verb": "arch",
+  "stress": "final",
+  "preterite": "arched",
+  "reference": "arched"
+ },
+ {
+  "verb": "ash",
+  "stress": "final",
+  "preterite": "ashed",
+  "reference": "ashed"
+ },
+ {
+  "verb": "assassinate",
+  "stress": "final",
+  "preterite": "assassinated",
+  "reference": "assassinated"
+ },
+ {
+  "verb": "assemble",
+  "stress": "nonfinal",
+  "preterite": "assembled",
+  "reference": "assembled"
+ },
+ {
+  "verb": "assess",
+  "stress": "final",
+  "preterite": "assessed",
+  "reference": "assessed"
+ },
+ {
+  "verb": "assimilate",
+  "stress": "final",
+  "preterite": "assimilated",
+  "reference": "assimilated"
+ },
+ {
+  "verb": "assist",
+  "stress": "final",
+  "preterite": "assisted",
+  "reference": "assisted"
+ },
+ {
+  "verb": "assume",
+  "stress": "final",
+  "preterite": "assumed",
+  "reference": "assumed"
+ },
+ {
+  "verb": "attach",
+  "stress": "final",
+  "preterite": "attached",
+  "reference": "attached"
+ },
+ {
+  "verb": "audit",
+  "stress": "nonfinal",
+  "preterite": "audited",
+  "reference": "audited"
+ },
+ {
+  "verb": "author",
+  "stress": "nonfinal",
+  "preterite": "authored",
+  "reference": "authored"
+ },
+ {
+  "verb": "automobile",
+  "stress": "final",
+  "preterite": "automobiled",
+  "reference": "automobiled"
+ },
+ {
+  "verb": "autopsy",
+  "stress": "nonfinal",
+  "preterite": "autopsied",
+  "reference": "autopsied"
+ },
+ {
+  "verb": "avoid",
+  "stress": "final",
+  "preterite": "avoided",
+  "reference": "avoided"
+ },
+ {
+  "verb": "badge",
+  "stress": "final",
+  "preterite": "badged",
+  "reference": "badged"
+ },
+ {
+  "verb": "badger",
+  "stress": "nonfinal",
+  "preterite": "badgered",
+  "reference": "badgered"
+ },
+ {
+  "verb": "bag",
+  "stress": "final",
+  "preterite": "bagged",
+  "reference": "bagged"
+ },
+ {
+  "verb": "bale",
+  "stress": "final",
+  "preterite": "baled",
+  "reference": "baled"
+ },
+ {
+  "verb": "ball",
+  "stress": "final",
+  "preterite": "balled",
+  "reference": "balled"
+ },
+ {
+  "verb": "bandage",
+  "stress": "nonfinal",
+  "preterite": "bandaged",
+  "reference": "bandaged"
+ },
+ {
+  "verb": "bankrupt",
+  "stress": "nonfinal",
+  "preterite": "bankrupted",
+  "reference": "bankrupted"
+ },
+ {
+  "verb": "barb",
+  "stress": "final",
+  "preterite": "barbed",
+  "reference": "barbed"
+ },
+ {
+  "verb": "bare",
+  "stress": "final",
+  "preterite": "bared",
+  "reference": "bared"
+ },
+ {
+  "verb": "barge",
+  "stress": "final",
+  "preterite": "barged",
+  "reference": "barged"
+ },
+ {
+  "verb": "base",
+  "stress": "final",
+  "preterite": "based",
+  "reference": "based"
+ },
+ {
+  "verb": "beacon",
+  "stress": "nonfinal",
+  "preterite": "beaconed",
+  "reference": "beaconed"
+ },
+ {
+  "verb": "beam",
+  "stress": "final",
+  "preterite": "beamed",
+  "reference": "beamed"
+ },
+ {
+  "verb": "beard",
+  "stress": "final",
+  "preterite": "bearded",
+  "reference": "bearded"
+ },
+ {
+  "verb": "beep",
+  "stress": "final",
+  "preterite": "beeped",
+  "reference": "beeped"
+ },
+ {
+  "verb": "beetle",
+  "stress": "nonfinal",
+  "preterite": "beetled",
+  "reference": "beetled"
+ },
+ {
+  "verb": "beggar",
+  "stress": "nonfinal",
+  "preterite": "beggared",
+  "reference": "beggared"
+ },
+ {
+  "verb": "behave",
+  "stress": "final",
+  "preterite": "behaved",
+  "reference": "behaved"
+ },
+ {
+  "verb": "believe",
+  "stress": "final",
+  "preterite": "believed",
+  "reference": "believed"
+ },
+ {
+  "verb": "bell",
+  "stress": "final",
+  "preterite": "belled",
+  "reference": "belled"
+ },
+ {
+  "verb": "bill",
+  "stress": "final",
+  "preterite": "billed",
+  "reference": "billed"
+ },
+ {
+  "verb": "birch",
+  "stress": "final",
+  "preterite": "birched",
+  "reference": "birched"
+ },
+ {
+  "verb": "birdie",
+  "stress": "nonfinal",
+  "preterite": "birdied",
+  "reference": "birdied"
+ },
+ {
+  "verb": "bitter",
+  "stress": "nonfinal",
+  "preterite": "bittered",
+  "reference": "bittered"
+ },
+ {
+  "verb": "blacklist",
+  "stress": "final",
+  "preterite": "blacklisted",
+  "reference": "blacklisted"
+ },
+ {
+  "verb": "blame",
+  "stress": "final",
+  "preterite": "blamed",
+  "reference": "blamed"
+ },
+ {
+  "verb": "blank",
+  "stress": "final",
+  "preterite": "blanked",
+  "reference": "blanked"
+ },
+ {
+  "verb": "blend",
+  "stress": "final",
+  "preterite": "blended",
+  "reference": "blended"
+ },
+ {
+  "verb": "bless",
+  "stress": "final",
+  "preterite": "blessed",
+  "reference": "blessed"
+ },
+ {
+  "verb": "bloom",
+  "stress": "final",
+  "preterite": "bloomed",
+  "reference": "bloomed"
+ },
+ {
+  "verb": "blot",
+  "stress": "final",
+  "preterite": "blotted",
+  "reference": "blotted"
+ },
+ {
+  "verb": "blunt",
+  "stress": "final",
+  "preterite": "blunted",
+  "reference": "blunted"
+ },
+ {
+  "verb": "blur",
+  "stress": "final",
+  "preterite": "blurred",
+  "reference": "blurred"
+ },
+ {
+  "verb": "boat",
+  "stress": "final",
+  "preterite": "boated",
+  "reference": "boated"
+ },
+ {
+  "verb": "bob",
+  "stress": "final",
+  "preterite": "bobbed",
+  "reference": "bobbed"
+ },
+ {
+  "verb": "boogie",
+  "stress": "nonfinal",
+  "preterite": "boogied",
+  "reference": "boogied"
+ },
+ {
+  "verb": "boom",
+  "stress": "final",
+  "preterite": "boomed",
+  "reference": "boomed"
+ },
+ {
+  "verb": "boomerang",
+  "stress": "final",
+  "preterite": "boomeranged",
+  "reference": "boomeranged"
+ },
+ {
+  "verb": "bop",
+  "stress": "final",
+  "preterite": "bopped",
+  "reference": "bopped"
+ },
+ {
+  "verb": "bosom",
+  "stress": "nonfinal",
+  "preterite": "bosomed",
+  "reference": "bosomed"
+ },
+ {
+  "verb": "bottle",
+  "stress": "nonfinal",
+  "preterite": "bottled",
+  "reference": "bottled"
+ },
+ {
+  "verb": "bounce",
+  "stress": "final",
+  "preterite": "bounced",
+  "reference": "bounced"
+ },
+ {
+  "verb": "bow",
+  "stress": "final",
+  "preterite": "bowed",
+  "reference": "bowed"
+ },
+ {
+  "verb": "box",
+  "stress": "final",
+  "preterite": "boxed",
+  "reference": "boxed"
+ },
+ {
+  "verb": "brace",
+  "stress": "final",
+  "preterite": "braced",
+  "reference": "braced"
+ },
+ {
+  "verb": "brad",
+  "stress": "final",
+  "preterite": "bradded",
+  "reference": "bradded"
+ },
+ {
+  "verb": "brake",
+  "stress": "final",
+  "preterite": "braked",
+  "reference": "braked"
+ },
+ {
+  "verb": "bread",
+  "stress": "final",
+  "preterite": "breaded",
+  "reference": "breaded"
+ },
+ {
+  "verb": "breeze",
+  "stress": "final",
+  "preterite": "breezed",
+  "reference": "breezed"
+ },
+ {
+  "verb": "brew",
+  "stress": "final",
+  "preterite": "brewed",
+  "reference": "brewed"
+ },
+ {
+  "verb": "brim",
+  "stress": "final",
+  "preterite": "brimmed",
+  "reference": "brimmed"
+ },
+ {
+  "verb": "brine",
+  "stress": "final",
+  "preterite": "brined",
+  "reference": "brined"
+ },
+ {
+  "verb": "broker",
+  "stress": "nonfinal",
+  "preterite": "brokered",
+  "reference": "brokered"
+ },
+ {
+  "verb": "browse",
+  "stress": "final",
+  "preterite": "browsed",
+  "reference": "browsed"
+ },
+ {
+  "verb": "bruise",
+  "stress": "final",
+  "preterite": "bruised",
+  "reference": "bruised"
+ },
+ {
+  "verb": "bubble",
+  "stress": "nonfinal",
+  "preterite": "bubbled",
+  "reference": "bubbled"
+ },
+ {
+  "verb": "bud",
+  "stress": "final",
+  "preterite": "budded",
+  "reference": "budded"
+ },
+ {
+  "verb": "buff",
+  "stress": "final",
+  "preterite": "buffed",
+  "reference": "buffed"
+ },
+ {
+  "verb": "bull",
+  "stress": "final",
+  "preterite": "bulled",
+  "reference": "bulled"
+ },
+ {
+  "verb": "bum",
+  "stress": "final",
+  "preterite": "bummed",
+  "reference": "bummed"
+ },
+ {
+  "verb": "bunk",
+  "stress": "final",
+  "preterite": "bunked",
+  "reference": "bunked"
+ },
+ {
+  "verb": "bunker",
+  "stress": "nonfinal",
+  "preterite": "bunkered",
+  "reference": "bunkered"
+ },
+ {
+  "verb": "bury",
+  "stress": "nonfinal",
+  "preterite": "buried",
+  "reference": "buried"
+ },
+ {
+  "verb": "butter",
+  "stress": "nonfinal",
+  "preterite": "buttered",
+  "reference": "buttered"
+ },
+ {
+  "verb": "buzz",
+  "stress": "final",
+  "preterite": "buzzed",
+  "reference": "buzzed"
+ },
+ {
+  "verb": "calendar",
+  "stress": "nonfinal",
+  "preterite": "calendared",
+  "reference": "calendared"
+ },
+ {
+  "verb": "call",
+  "stress": "final",
+  "preterite": "called",
+  "reference": "called"
+ },
+ {
+  "verb": "campaign",
+  "stress": "final",
+  "preterite": "campaigned",
+  "reference": "campaigned"
+ },
+ {
+  "verb": "candle",
+  "stress": "nonfinal",
+  "preterite": "candled",
+  "reference": "candled"
+ },
+ {
+  "verb": "canopy",
+  "stress": "nonfinal",
+  "preterite": "canopied",
+  "reference": "canopied"
+ },
+ {
+  "verb": "canton",
+  "stress": "nonfinal",
+  "preterite": "cantoned",
+  "reference": "cantoned"
+ },
+ {
+  "verb": "capsule",
+  "stress": "nonfinal",
+  "preterite": "capsuled",
+  "reference": "capsuled"
+ },
+ {
+  "verb": "carpenter",
+  "stress": "nonfinal",
+  "preterite": "carpentered",
+  "reference": "carpentered"
+ },
+ {
+  "verb": "carve",
+  "stress": "final",
+  "preterite": "carved",
+  "reference": "carved"
+ },
+ {
+  "verb": "cascade",
+  "stress": "final",
+  "preterite": "cascaded",
+  "reference": "cascaded"
+ },
+ {
+  "verb": "case",
+  "stress": "final",
+  "preterite": "cased",
+  "reference": "cased"
+ },
+ {
+  "verb": "cashier",
+  "stress": "final",
+  "preterite": "cashiered",
+  "reference": "cashiered"
+ },
+ {
+  "verb": "casket",
+  "stress": "nonfinal",
+  "preterite": "casketed",
+  "reference": "casketed"
+ },
+ {
+  "verb": "castle",
+  "stress": "nonfinal",
+  "preterite": "castled",
+  "reference": "castled"
+ },
+ {
+  "verb": "catalogue",
+  "stress": "final",
+  "preterite": "catalogued",
+  "reference": "catalogued"
+ },
+ {
+  "verb": "caucus",
+  "stress": "nonfinal",
+  "preterite": "caucused",
+  "reference": "caucused"
+ },
+ {
+  "verb": "celebrate",
+  "stress": "final",
+  "preterite": "celebrated",
+  "reference": "celebrated"
+ },
+ {
+  "verb": "censor",
+  "stress": "nonfinal",
+  "preterite": "censored",
+  "reference": "censored"
+ },
+ {
+  "verb": "certify",
+  "stress": "final",
+  "preterite": "certified",
+  "reference": "certified"
+ },
+ {
+  "verb": "characterize",
+  "stress": "final",
+  "preterite": "characterized",
+  "reference": "characterized"
+ },
+ {
+  "verb": "chatter",
+  "stress": "nonfinal",
+  "preterite": "chattered",
+  "reference": "chattered"
+ },
+ {
+  "verb": "chew",
+  "stress": "final",
+  "preterite": "chewed",
+  "reference": "chewed"
+ },
+ {
+  "verb": "chime",
+  "stress": "final",
+  "preterite": "chimed",
+  "reference": "chimed"
+ },
+ {
+  "verb": "chuckle",
+  "stress": "nonfinal",
+  "preterite": "chuckled",
+  "reference": "chuckled"
+ },
+ {
+  "verb": "church",
+  "stress": "final",
+  "preterite": "churched",
+  "reference": "churched"
+ },
+ {
+  "verb": "circle",
+  "stress": "nonfinal",
+  "preterite": "circled",
+  "reference": "circled"
+ },
+ {
+  "verb": "circulate",
+  "stress": "final",
+  "preterite": "circulated",
+  "reference": "circulated"
+ },
+ {
+  "verb": "clap",
+  "stress": "final",
+  "preterite": "clapped",
+  "reference": "clapped"
+ },
+ {
+  "verb": "clarify",
+  "stress": "final",
+  "preterite": "clarified",
+  "reference": "clarified"
+ },
+ {
+  "verb": "claw",
+  "stress": "final",
+  "preterite": "clawed",
+  "reference": "clawed"
+ },
+ {
+  "verb": "clean",
+  "stress": "final",
+  "preterite": "cleaned",
+  "reference": "cleaned"
+ },
+ {
+  "verb": "clear",
+  "stress": "final",
+  "preterite": "cleared",
+  "reference": "cleared"
+ },
+ {
+  "verb": "click",
+  "stress": "final",
+  "preterite": "clicked",
+  "reference": "clicked"
+ },
+ {
+  "verb": "clinch",
+  "stress": "final",
+  "preterite": "clinched",
+  "reference": "clinched"
+ },
+ {
+  "verb": "clone",
+  "stress": "final",
+  "preterite": "cloned",
+  "reference": "cloned"
+ },
+ {
+  "verb": "cloud",
+  "stress": "final",
+  "preterite": "clouded",
+  "reference": "clouded"
+ },
+ {
+  "verb": "clue",
+  "stress": "final",
+  "preterite": "clued",
+  "reference": "clued"
+ },
+ {
+  "verb": "cluster",
+  "stress": "nonfinal",
+  "preterite": "clustered",
+  "reference": "clustered"
+ },
+ {
+  "verb": "cock",
+  "stress": "final",
+  "preterite": "cocked",
+  "reference": "cocked"
+ },
+ {
+  "verb": "cog",
+  "stress": "final",
+  "preterite": "cogged",
+  "reference": "cogged"
+ },
+ {
+  "verb": "coincide",
+  "stress": "final",
+  "preterite": "coincided",
+  "reference": "coincided"
+ },
+ {
+  "verb": "coke",
+  "stress": "final",
+  "preterite": "coked",
+  "reference": "coked"
+ },
+ {
+  "verb": "collaborate",
+  "stress": "final",
+  "preterite": "collaborated",
+  "reference": "collaborated"
+ },
+ {
+  "verb": "collapse",
+  "stress": "final",
+  "preterite": "collapsed",
+  "reference": "collapsed"
+ },
+ {
+  "verb": "collar",
+  "stress": "nonfinal",
+  "preterite": "collared",
+  "reference": "collared"
+ },
+ {
+  "verb": "collide",
+  "stress": "final",
+  "preterite": "collided",
+  "reference": "collided"
+ },
+ {
+  "verb": "commute",
+  "stress": "final",
+  "preterite": "commuted",
+  "reference": "commuted"
+ },
+ {
+  "verb": "company",
+  "stress": "nonfinal",
+  "preterite": "companied",
+  "reference": "companied"
+ },
+ {
+  "verb": "complete",
+  "stress": "final",
+  "preterite": "completed",
+  "reference": "completed"
+ },
+ {
+  "verb": "complexion",
+  "stress": "nonfinal",
+  "preterite": "complexioned",
+  "reference": "complexioned"
+ },
+ {
+  "verb": "compound",
+  "stress": "nonfinal",
+  "preterite": "compounded",
+  "reference": "compounded"
+ },
+ {
+  "verb": "concentrate",
+  "stress": "final",
+  "preterite": "concentrated",
+  "reference": "concentrated"
+ },
+ {
+  "verb": "concrete",
+  "stress": "final",
+  "preterite": "concreted",
+  "reference": "concreted"
+ },
+ {
+  "verb": "confer",
+  "stress": "final",
+  "preterite": "conferred",
+  "reference": "conferred"
+ },
+ {
+  "verb": "confess",
+  "stress": "final",
+  "preterite": "confessed",
+  "reference": "confessed"
+ },
+ {
+  "verb": "configure",
+  "stress": "nonfinal",
+  "preterite": "configured",
+  "reference": "configured"
+ },
+ {
+  "verb": "confuse",
+  "stress": "final",
+  "preterite": "confused",
+  "reference": "confused"
+ },
+ {
+  "verb": "consist",
+  "stress": "final",
+  "preterite": "consisted",
+  "reference": "consisted"
+ },
+ {
+  "verb": "constitute",
+  "stress": "final",
+  "preterite": "constituted",
+  "reference": "constituted"
+ },
+ {
+  "verb": "contour",
+  "stress": "final",
+  "preterite": "contoured",
+  "reference": "contoured"
+ },
+ {
+  "verb": "control",
+  "stress": "final",
+  "preterite": "controlled",
+  "reference": "controlled"
+ },
+ {
+  "verb": "convert",
+  "stress": "nonfinal",
+  "preterite": "converted",
+  "reference": "converted"
+ },
+ {
+  "verb": "convoy",
+  "stress": "final",
+  "preterite": "convoyed",
+  "reference": "convoyed"
+ },
+ {
+  "verb": "cork",
+  "stress": "final",
+  "preterite": "corked",
+  "reference": "corked"
+ },
+ {
+  "verb": "correlate",
+  "stress": "final",
+  "preterite": "correlated",
+  "reference": "correlated"
+ },
+ {
+  "verb": "costume",
+  "stress": "final",
+  "preterite": "costumed",
+  "reference": "costumed"
+ },
+ {
+  "verb": "count",
+  "stress": "final",
+  "preterite": "counted",
+  "reference": "counted"
+ },
+ {
+  "verb": "counterpoint",
+  "stress": "final",
+  "preterite": "counterpointed",
+  "reference": "counterpointed"
+ },
+ {
+  "verb": "course",
+  "stress": "final",
+  "preterite": "coursed",
+  "reference": "coursed"
+ },
+ {
+  "verb": "crab",
+  "stress": "final",
+  "preterite": "crabbed",
+  "reference": "crabbed"
+ },
+ {
+  "verb": "cram",
+  "stress": "final",
+  "preterite": "crammed",
+  "reference": "crammed"
+ },
+ {
+  "verb": "crank",
+  "stress": "final",
+  "preterite": "cranked",
+  "reference": "cranked"
+ },
+ {
+  "verb": "crash",
+  "stress": "final",
+  "preterite": "crashed",
+  "reference": "crashed"
+ },
+ {
+  "verb": "crate",
+  "stress": "final",
+  "preterite": "crated",
+  "reference": "crated"
+ },
+ {
+  "verb": "crave",
+  "stress": "final",
+  "preterite": "craved",
+  "reference": "craved"
+ },
+ {
+  "verb": "craze",
+  "stress": "final",
+  "preterite": "crazed",
+  "reference": "crazed"
+ },
+ {
+  "verb": "create",
+  "stress": "final",
+  "preterite": "created",
+  "reference": "created"
+ },
+ {
+  "verb": "crew",
+  "stress": "final",
+  "preterite": "crewed",
+  "reference": "crewed"
+ },
+ {
+  "verb": "cross",
+  "stress": "final",
+  "preterite": "crossed",
+  "reference": "crossed"
+ },
+ {
+  "verb": "crouch",
+  "stress": "final",
+  "preterite": "crouched",
+  "reference": "crouched"
+ },
+ {
+  "verb": "crowd",
+  "stress": "final",
+  "preterite": "crowded",
+  "reference": "crowded"
+ },
+ {
+  "verb": "cub",
+  "stress": "final",
+  "preterite": "cubbed",
+  "reference": "cubbed"
+ },
+ {
+  "verb": "cube",
+  "stress": "final",
+  "preterite": "cubed",
+  "reference": "cubed"
+ },
+ {
+  "verb": "cuddle",
+  "stress": "nonfinal",
+  "preterite": "cuddled",
+  "reference": "cuddled"
+ },
+ {
+  "verb": "cuff",
+  "stress": "final",
+  "preterite": "cuffed",
+  "reference": "cuffed"
+ },
+ {
+  "verb": "cultivate",
+  "stress": "final",
+  "preterite": "cultivated",
+  "reference": "cultivated"
+ },
+ {
+  "verb": "culture",
+  "stress": "nonfinal",
+  "preterite": "cultured",
+  "reference": "cultured"
+ },
+ {
+  "verb": "cup",
+  "stress": "final",
+  "preterite": "cupped",
+  "reference": "cupped"
+ },
+ {
+  "verb": "curb",
+  "stress": "final",
+  "preterite": "curbed",
+  "reference": "curbed"
+ },
+ {
+  "verb": "curry",
+  "stress": "nonfinal",
+  "preterite": "curried",
+  "reference": "curried"
+ },
+ {
+  "verb": "curtain",
+  "stress": "nonfinal",
+  "preterite": "curtained",
+  "reference": "curtained"
+ },
+ {
+  "verb": "cycle",
+  "stress": "nonfinal",
+  "preterite": "cycled",
+  "reference": "cycled"
+ },
+ {
+  "verb": "dare",
+  "stress": "final",
+  "preterite": "dared",
+  "reference": "dared"
+ },
+ {
+  "verb": "dart",
+  "stress": "final",
+  "preterite": "darted",
+  "reference": "darted"
+ },
+ {
+  "verb": "decline",
+  "stress": "final",
+  "preterite": "declined",
+  "reference": "declined"
+ },
+ {
+  "verb": "decode",
+  "stress": "final",
+  "preterite": "decoded",
+  "reference": "decoded"
+ },
+ {
+  "verb": "decoy",
+  "stress": "final",
+  "preterite": "decoyed",
+  "reference": "decoyed"
+ },
+ {
+  "verb": "decrease",
+  "stress": "final",
+  "preterite": "decreased",
+  "reference": "decreased"
+ },
+ {
+  "verb": "decree",
+  "stress": "final",
+  "preterite": "decreed",
+  "reference": "decreed"
+ },
+ {
+  "verb": "delegate",
+  "stress": "final",
+  "preterite": "delegated",
+  "reference": "delegated"
+ },
+ {
+  "verb": "delete",
+  "stress": "final",
+  "preterite": "deleted",
+  "reference": "deleted"
+ },
+ {
+  "verb": "denote",
+  "stress": "final",
+  "preterite": "denoted",
+  "reference": "denoted"
+ },
+ {
+  "verb": "denounce",
+  "stress": "final",
+  "preterite": "denounced",
+  "reference": "denounced"
+ },
+ {
+  "verb": "deposit",
+  "stress": "nonfinal",
+  "preterite": "deposited",
+  "reference": "deposited"
+ },
+ {
+  "verb": "desert",
+  "stress": "nonfinal",
+  "preterite": "deserted",
+  "reference": "deserted"
+ },
+ {
+  "verb": "designate",
+  "stress": "final",
+  "preterite": "designated",
+  "reference": "designated"
+ },
+ {
+  "verb": "desire",
+  "stress": "nonfinal",
+  "preterite": "desired",
+  "reference": "desired"
+ },
+ {
+  "verb": "determine",
+  "stress": "nonfinal",
+  "preterite": "determined",
+  "reference": "determined"
+ },
+ {
+  "verb": "develop",
+  "stress": "nonfinal",
+  "preterite": "developed",
+  "reference": "developed"
+ },
+ {
+  "verb": "devote",
+  "stress": "final",
+  "preterite": "devoted",
+  "reference": "devoted"
+ },
+ {
+  "verb": "diagram",
+  "stress": "final",
+  "preterite": "diagrammed",
+  "reference": "diagrammed"
+ },
+ {
+  "verb": "dictate",
+  "stress": "final",
+  "preterite": "dictated",
+  "reference": "dictated"
+ },
+ {
+  "verb": "digest",
+  "stress": "final",
+  "preterite": "digested",
+  "reference": "digested"
+ },
+ {
+  "verb": "dilute",
+  "stress": "final",
+  "preterite": "diluted",
+  "reference": "diluted"
+ },
+ {
+  "verb": "ding",
+  "stress": "final",
+  "preterite": "dinged",
+  "reference": "dinged"
+ },
+ {
+  "verb": "disagree",
+  "stress": "final",
+  "preterite": "disagreed",
+  "reference": "disagreed"
+ },
+ {
+  "verb": "discontinue",
+  "stress": "nonfinal",
+  "preterite": "discontinued",
+  "reference": "discontinued"
+ },
+ {
+  "verb": "discourse",
+  "stress": "nonfinal",
+  "preterite": "discoursed",
+  "reference": "discoursed"
+ },
+ {
+  "verb": "dish",
+  "stress": "final",
+  "preterite": "dished",
+  "reference": "dished"
+ },
+ {
+  "verb": "dispense",
+  "stress": "final",
+  "preterite": "dispensed",
+  "reference": "dispensed"
+ },
+ {
+  "verb": "disperse",
+  "stress": "final",
+  "preterite": "dispersed",
+  "reference": "dispersed"
+ },
+ {
+  "verb": "distance",
+  "stress": "nonfinal",
+  "preterite": "distanced",
+  "reference": "distanced"
+ },
+ {
+  "verb": "distribute",
+  "stress": "nonfinal",
+  "preterite": "distributed",
+  "reference": "distributed"
+ },
+ {
+  "verb": "ditch",
+  "stress": "final",
+  "preterite": "ditched",
+  "reference": "ditched"
+ },
+ {
+  "verb": "diversify",
+  "stress": "final",
+  "preterite": "diversified",
+  "reference": "diversified"
+ },
+ {
+  "verb": "dizzy",
+  "stress": "nonfinal",
+  "preterite": "dizzied",
+  "reference": "dizzied"
+ },
+ {
+  "verb": "doctor",
+  "stress": "nonfinal",
+  "preterite": "doctored",
+  "reference": "doctored"
+ },
+ {
+  "verb": "donate",
+  "stress": "final",
+  "preterite": "donated",
+  "reference": "donated"
+ },
+ {
+  "verb": "doodle",
+  "stress": "nonfinal",
+  "preterite": "doodled",
+  "reference": "doodled"
+ },
+ {
+  "verb": "douche",
+  "stress": "final",
+  "preterite": "douched",
+  "reference": "douched"
+ },
+ {
+  "verb": "download",
+  "stress": "final",
+  "preterite": "downloaded",
+  "reference": "downloaded"
+ },
+ {
+  "verb": "drain",
+  "stress": "final",
+  "preterite": "drained",
+  "reference": "drained"
+ },
+ {
+  "verb": "dredge",
+  "stress": "final",
+  "preterite": "dredged",
+  "reference": "dredged"
+ },
+ {
+  "verb": "dress",
+  "stress": "final",
+  "preterite": "dressed",
+  "reference": "dressed"
+ },
+ {
+  "verb": "drizzle",
+  "stress": "nonfinal",
+  "preterite": "drizzled",
+  "reference": "drizzled"
+ },
+ {
+  "verb": "dub",
+  "stress": "final",
+  "preterite": "dubbed",
+  "reference": "dubbed"
+ },
+ {
+  "verb": "dummy",
+  "stress": "nonfinal",
+  "preterite": "dummied",
+  "reference": "dummied"
+ },
+ {
+  "verb": "dunk",
+  "stress": "final",
+  "preterite": "dunked",
+  "reference": "dunked"
+ },
+ {
+  "verb": "dye",
+  "stress": "final",
+  "preterite": "dyed",
+  "reference": "dyed"
+ },
+ {
+  "verb": "dynamite",
+  "stress": "final",
+  "preterite": "dynamited",
+  "reference": "dynamited"
+ },
+ {
+  "verb": "ease",
+  "stress": "final",
+  "preterite": "eased",
+  "reference": "eased"
+ },
+ {
+  "verb": "eddy",
+  "stress": "nonfinal",
+  "preterite": "eddied",
+  "reference": "eddied"
+ },
+ {
+  "verb": "egg",
+  "stress": "final",
+  "preterite": "egged",
+  "reference": "egged"
+ },
+ {
+  "verb": "elbow",
+  "stress": "final",
+  "preterite": "elbowed",
+  "reference": "elbowed"
+ },
+ {
+  "verb": "enamel",
+  "stress": "nonfinal",
+  "preterite": "enameled",
+  "reference": "enameled"
+ },
+ {
+  "verb": "endorse",
+  "stress": "final",
+  "preterite": "endorsed",
+  "reference": "endorsed"
+ },
+ {
+  "verb": "enlist",
+  "stress": "final",
+  "preterite": "enlisted",
+  "reference": "enlisted"
+ },
+ {
+  "verb": "equate",
+  "stress": "final",
+  "preterite": "equated",
+  "reference": "equated"
+ },
+ {
+  "verb": "establish",
+  "stress": "nonfinal",
+  "preterite": "established",
+  "reference": "established"
+ },
+ {
+  "verb": "evaluate",
+  "stress": "final",
+  "preterite": "evaluated",
+  "reference": "evaluated"
+ },
+ {
+  "verb": "excerpt",
+  "stress": "nonfinal",
+  "preterite": "excerpted",
+  "reference": "excerpted"
+ },
+ {
+  "verb": "excise",
+  "stress": "final",
+  "preterite": "excised",
+  "reference": "excised"
+ },
+ {
+  "verb": "excuse",
+  "stress": "final",
+  "preterite": "excused",
+  "reference": "excused"
+ },
+ {
+  "verb": "exercise",
+  "stress": "final",
+  "preterite": "exercised",
+  "reference": "exercised"
+ },
+ {
+  "verb": "exhaust",
+  "stress": "final",
+  "preterite": "exhausted",
+  "reference": "exhausted"
+ },
+ {
+  "verb": "expedite",
+  "stress": "final",
+  "preterite": "expedited",
+  "reference": "expedited"
+ },
+ {
+  "verb": "expense",
+  "stress": "final",
+  "preterite": "expensed",
+  "reference": "expensed"
+ },
+ {
+  "verb": "experiment",
+  "stress": "nonfinal",
+  "preterite": "experimented",
+  "reference": "experimented"
+ },
+ {
+  "verb": "explode",
+  "stress": "final",
+  "preterite": "exploded",
+  "reference": "exploded"
+ },
+ {
+  "verb": "explore",
+  "stress": "final",
+  "preterite": "explored",
+  "reference": "explored"
+ },
+ {
+  "verb": "express",
+  "stress": "final",
+  "preterite": "expressed",
+  "reference": "expressed"
+ },
+ {
+  "verb": "extract",
+  "stress": "final",
+  "preterite": "extracted",
+  "reference": "extracted"
+ },
+ {
+  "verb": "eyewitness",
+  "stress": "nonfinal",
+  "preterite": "eyewitnessed",
+  "reference": "eyewitnessed"
+ },
+ {
+  "verb": "face",
+  "stress": "final",
+  "preterite": "faced",
+  "reference": "faced"
+ },
+ {
+  "verb": "factor",
+  "stress": "nonfinal",
+  "preterite": "factored",
+  "reference": "factored"
+ },
+ {
+  "verb": "fade",
+  "stress": "final",
+  "preterite": "faded",
+  "reference": "faded"
+ },
+ {
+  "verb": "faggot",
+  "stress": "nonfinal",
+  "preterite": "faggoted",
+  "reference": "faggoted"
+ },
+ {
+  "verb": "farce",
+  "stress": "final",
+  "preterite": "farced",
+  "reference": "farced"
+ },
+ {
+  "verb": "fast",
+  "stress": "final",
+  "preterite": "fasted",
+  "reference": "fasted"
+ },
+ {
+  "verb": "fathom",
+  "stress": "nonfinal",
+  "preterite": "fathomed",
+  "reference": "fathomed"
+ },
+ {
+  "verb": "fawn",
+  "stress": "final",
+  "preterite": "fawned",
+  "reference": "fawned"
+ },
+ {
+  "verb": "fax",
+  "stress": "final",
+  "preterite": "faxed",
+  "reference": "faxed"
+ },
+ {
+  "verb": "feather",
+  "stress": "nonfinal",
+  "preterite": "feathered",
+  "reference": "feathered"
+ },
+ {
+  "verb": "fend",
+  "stress": "final",
+  "preterite": "fended",
+  "reference": "fended"
+ },
+ {
+  "verb": "field",
+  "stress": "final",
+  "preterite": "fielded",
+  "reference": "fielded"
+ },
+ {
+  "verb": "file",
+  "stress": "final",
+  "preterite": "filed",
+  "reference": "filed"
+ },
+ {
+  "verb": "fill",
+  "stress": "final",
+  "preterite": "filled",
+  "reference": "filled"
+ },
+ {
+  "verb": "fin",
+  "stress": "final",
+  "preterite": "finned",
+  "reference": "finned"
+ },
+ {
+  "verb": "fit",
+  "stress": "final",
+  "preterite": "fitted",
+  "reference": "fitted"
+ },
+ {
+  "verb": "flank",
+  "stress": "final",
+  "preterite": "flanked",
+  "reference": "flanked"
+ },
+ {
+  "verb": "flaw",
+  "stress": "final",
+  "preterite": "flawed",
+  "reference": "flawed"
+ },
+ {
+  "verb": "flicker",
+  "stress": "nonfinal",
+  "preterite": "flickered",
+  "reference": "flickered"
+ },
+ {
+  "verb": "float",
+  "stress": "final",
+  "preterite": "floated",
+  "reference": "floated"
+ },
+ {
+  "verb": "flock",
+  "stress": "final",
+  "preterite": "flocked",
+  "reference": "flocked"
+ },
+ {
+  "verb": "fold",
+  "stress": "final",
+  "preterite": "folded",
+  "reference": "folded"
+ },
+ {
+  "verb": "follow",
+  "stress": "nonfinal",
+  "preterite": "followed",
+  "reference": "followed"
+ },
+ {
+  "verb": "force",
+  "stress": "final",
+  "preterite": "forced",
+  "reference": "forced"
+ },
+ {
+  "verb": "ford",
+  "stress": "final",
+  "preterite": "forded",
+  "reference": "forded"
+ },
+ {
+  "verb": "foreground",
+  "stress": "final",
+  "preterite": "foregrounded",
+  "reference": "foregrounded"
+ },
+ {
+  "verb": "forfeit",
+  "stress": "nonfinal",
+  "preterite": "forfeited",
+  "reference": "forfeited"
+ },
+ {
+  "verb": "forge",
+  "stress": "final",
+  "preterite": "forged",
+  "reference": "forged"
+ },
+ {
+  "verb": "format",
+  "stress": "final",
+  "preterite": "formatted",
+  "reference": "formatted"
+ },
+ {
+  "verb": "foster",
+  "stress": "nonfinal",
+  "preterite": "fostered",
+  "reference": "fostered"
+ },
+ {
+  "verb": "foul",
+  "stress": "final",
+  "preterite": "fouled",
+  "reference": "fouled"
+ },
+ {
+  "verb": "frame",
+  "stress": "final",
+  "preterite": "framed",
+  "reference": "framed"
+ },
+ {
+  "verb": "fresco",
+  "stress": "nonfinal",
+  "preterite": "frescoed",
+  "reference": "frescoed"
+ },
+ {
+  "verb": "fringe",
+  "stress": "final",
+  "preterite": "fringed",
+  "reference": "fringed"
+ },
+ {
+  "verb": "frown",
+  "stress": "final",
+  "preterite": "frowned",
+  "reference": "frowned"
+ },
+ {
+  "verb": "fuel",
+  "stress": "nonfinal",
+  "preterite": "fueled",
+  "reference": "fueled"
+ },
+ {
+  "verb": "fuss",
+  "stress": "final",
+  "preterite": "fussed",
+  "reference": "fussed"
+ },
+ {
+  "verb": "gallop",
+  "stress": "nonfinal",
+  "preterite": "galloped",
+  "reference": "galloped"
+ },
+ {
+  "verb": "gamble",
+  "stress": "nonfinal",
+  "preterite": "gambled",
+  "reference": "gambled"
+ },
+ {
+  "verb": "garden",
+  "stress": "nonfinal",
+  "preterite": "gardened",
+  "reference": "gardened"
+ },
+ {
+  "verb": "garland",
+  "stress": "nonfinal",
+  "preterite": "garlanded",
+  "reference": "garlanded"
+ },
+ {
+  "verb": "gaze",
+  "stress": "final",
+  "preterite": "gazed",
+  "reference": "gazed"
+ },
+ {
+  "verb": "gee",
+  "stress": "final",
+  "preterite": "geed",
+  "reference": "geed"
+ },
+ {
+  "verb": "gel",
+  "stress": "final",
+  "preterite": "gelled",
+  "reference": "gelled"
+ },
+ {
+  "verb": "generate",
+  "stress": "final",
+  "preterite": "generated",
+  "reference": "generated"
+ },
+ {
+  "verb": "giggle",
+  "stress": "nonfinal",
+  "preterite": "giggled",
+  "reference": "giggled"
+ },
+ {
+  "verb": "ginger",
+  "stress": "nonfinal",
+  "preterite": "gingered",
+  "reference": "gingered"
+ },
+ {
+  "verb": "glare",
+  "stress": "final",
+  "preterite": "glared",
+  "reference": "glared"
+ },
+ {
+  "verb": "glass",
+  "stress": "final",
+  "preterite": "glassed",
+  "reference": "glassed"
+ },
+ {
+  "verb": "glorify",
+  "stress": "final",
+  "preterite": "glorified",
+  "reference": "glorified"
+ },
+ {
+  "verb": "glory",
+  "stress": "nonfinal",
+  "preterite": "gloried",
+  "reference": "gloried"
+ },
+ {
+  "verb": "gown",
+  "stress": "final",
+  "preterite": "gowned",
+  "reference": "gowned"
+ },
+ {
+  "verb": "graph",
+  "stress": "final",
+  "preterite": "graphed",
+  "reference": "graphed"
+ },
+ {
+  "verb": "grapple",
+  "stress": "nonfinal",
+  "preterite": "grappled",
+  "reference": "grappled"
+ },
+ {
+  "verb": "grass",
+  "stress": "final",
+  "preterite": "grassed",
+  "reference": "grassed"
+ },
+ {
+  "verb": "grease",
+  "stress": "final",
+  "preterite": "greased",
+  "reference": "greased"
+ },
+ {
+  "verb": "grill",
+  "stress": "final",
+  "preterite": "grilled",
+  "reference": "grilled"
+ },
+ {
+  "verb": "grin",
+  "stress": "final",
+  "preterite": "grinned",
+  "reference": "grinned"
+ },
+ {
+  "verb": "grip",
+  "stress": "final",
+  "preterite": "gripped",
+  "reference": "gripped"
+ },
+ {
+  "verb": "groin",
+  "stress": "final",
+  "preterite": "groined",
+  "reference": "groined"
+ },
+ {
+  "verb": "grub",
+  "stress": "final",
+  "preterite": "grubbed",
+  "reference": "grubbed"
+ },
+ {
+  "verb": "grudge",
+  "stress": "final",
+  "preterite": "grudged",
+  "reference": "grudged"
+ },
+ {
+  "verb": "guide",
+  "stress": "final",
+  "preterite": "guided",
+  "reference": "guided"
+ },
+ {
+  "verb": "gull",
+  "stress": "final",
+  "preterite": "gulled",
+  "reference": "gulled"
+ },
+ {
+  "verb": "gun",
+  "stress": "final",
+  "preterite": "gunned",
+  "reference": "gunned"
+ },
+ {
+  "verb": "gut",
+  "stress": "final",
+  "preterite": "gutted",
+  "reference": "gutted"
+ },
+ {
+  "verb": "gutter",
+  "stress": "nonfinal",
+  "preterite": "guttered",
+  "reference": "guttered"
+ },
+ {
+  "verb": "hack",
+  "stress": "final",
+  "preterite": "hacked",
+  "reference": "hacked"
+ },
+ {
+  "verb": "halt",
+  "stress": "final",
+  "preterite": "halted",
+  "reference": "halted"
+ },
+ {
+  "verb": "hand",
+  "stress": "final",
+  "preterite": "handed",
+  "reference": "handed"
+ },
+ {
+  "verb": "handle",
+  "stress": "nonfinal",
+  "preterite": "handled",
+  "reference": "handled"
+ },
+ {
+  "verb": "harass",
+  "stress": "final",
+  "preterite": "harassed",
+  "reference": "harassed"
+ },
+ {
+  "verb": "hare",
+  "stress": "final",
+  "preterite": "hared",
+  "reference": "hared"
+ },
+ {
+  "verb": "harry",
+  "stress": "nonfinal",
+  "preterite": "harried",
+  "reference": "harried"
+ },
+ {
+  "verb": "hatch",
+  "stress": "final",
+  "preterite": "hatched",
+  "reference": "hatched"
+ },
+ {
+  "verb": "haze",
+  "stress": "final",
+  "preterite": "hazed",
+  "reference": "hazed"
+ },
+ {
+  "verb": "headline",
+  "stress": "final",
+  "preterite": "headlined",
+  "reference": "headlined"
+ },
+ {
+  "verb": "heap",
+  "stress": "final",
+  "preterite": "heaped",
+  "reference": "heaped"
+ },
+ {
+  "verb": "hedge",
+  "stress": "final",
+  "preterite": "hedged",
+  "reference": "hedged"
+ },
+ {
+  "verb": "heel",
+  "stress": "final",
+  "preterite": "heeled",
+  "reference": "heeled"
+ },
+ {
+  "verb": "helm",
+  "stress": "final",
+  "preterite": "helmed",
+  "reference": "helmed"
+ },
+ {
+  "verb": "herd",
+  "stress": "final",
+  "preterite": "herded",
+  "reference": "herded"
+ },
+ {
+  "verb": "hesitate",
+  "stress": "final",
+  "preterite": "hesitated",
+  "reference": "hesitated"
+ },
+ {
+  "verb": "highlight",
+  "stress": "final",
+  "preterite": "highlighted",
+  "reference": "highlighted"
+ },
+ {
+  "verb": "hiss",
+  "stress": "final",
+  "preterite": "hissed",
+  "reference": "hissed"
+ },
+ {
+  "verb": "hitch",
+  "stress": "final",
+  "preterite": "hitched",
+  "reference": "hitched"
+ },
+ {
+  "verb": "hive",
+  "stress": "final",
+  "preterite": "hived",
+  "reference": "hived"
+ },
+ {
+  "verb": "hoard",
+  "stress": "final",
+  "preterite": "hoarded",
+  "reference": "hoarded"
+ },
+ {
+  "verb": "hog",
+  "stress": "final",
+  "preterite": "hogged",
+  "reference": "hogged"
+ },
+ {
+  "verb": "hoist",
+  "stress": "final",
+  "preterite": "hoisted",
+  "reference": "hoisted"
+ },
+ {
+  "verb": "homestead",
+  "stress": "final",
+  "preterite": "homesteaded",
+  "reference": "homesteaded"
+ },
+ {
+  "verb": "hood",
+  "stress": "final",
+  "preterite": "hooded",
+  "reference": "hooded"
+ },
+ {
+  "verb": "hook",
+  "stress": "final",
+  "preterite": "hooked",
+  "reference": "hooked"
+ },
+ {
+  "verb": "hoop",
+  "stress": "final",
+  "preterite": "hooped",
+  "reference": "hooped"
+ },
+ {
+  "verb": "horseshoe",
+  "stress": "final",
+  "preterite": "horseshoed",
+  "reference": "horseshoed"
+ },
+ {
+  "verb": "hose",
+  "stress": "final",
+  "preterite": "hosed",
+  "reference": "hosed"
+ },
+ {
+  "verb": "host",
+  "stress": "final",
+  "preterite": "hosted",
+  "reference": "hosted"
+ },
+ {
+  "verb": "huff",
+  "stress": "final",
+  "preterite": "huffed",
+  "reference": "huffed"
+ },
+ {
+  "verb": "hull",
+  "stress": "final",
+  "preterite": "hulled",
+  "reference": "hulled"
+ },
+ {
+  "verb": "hunt",
+  "stress": "final",
+  "preterite": "hunted",
+  "reference": "hunted"
+ },
+ {
+  "verb": "hustle",
+  "stress": "nonfinal",
+  "preterite": "hustled",
+  "reference": "hustled"
+ },
+ {
+  "verb": "hymn",
+  "stress": "final",
+  "preterite": "hymned",
+  "reference": "hymned"
+ },
+ {
+  "verb": "idle",
+  "stress": "nonfinal",
+  "preterite": "idled",
+  "reference": "idled"
+ },
+ {
+  "verb": "illustrate",
+  "stress": "final",
+  "preterite": "illustrated",
+  "reference": "illustrated"
+ },
+ {
+  "verb": "impede",
+  "stress": "final",
+  "preterite": "impeded",
+  "reference": "impeded"
+ },
+ {
+  "verb": "imply",
+  "stress": "final",
+  "preterite": "implied",
+  "reference": "implied"
+ },
+ {
+  "verb": "impress",
+  "stress": "final",
+  "preterite": "impressed",
+  "reference": "impressed"
+ },
+ {
+  "verb": "improvise",
+  "stress": "final",
+  "preterite": "improvised",
+  "reference": "improvised"
+ },
+ {
+  "verb": "incite",
+  "stress": "final",
+  "preterite": "incited",
+  "reference": "incited"
+ },
+ {
+  "verb": "incorporate",
+  "stress": "final",
+  "preterite": "incorporated",
+  "reference": "incorporated"
+ },
+ {
+  "verb": "incur",
+  "stress": "final",
+  "preterite": "incurred",
+  "reference": "incurred"
+ },
+ {
+  "verb": "indicate",
+  "stress": "final",
+  "preterite": "indicated",
+  "reference": "indicated"
+ },
+ {
+  "verb": "induce",
+  "stress": "final",
+  "preterite": "induced",
+  "reference": "induced"
+ },
+ {
+  "verb": "inhale",
+  "stress": "final",
+  "preterite": "inhaled",
+  "reference": "inhaled"
+ },
+ {
+  "verb": "initial",
+  "stress": "nonfinal",
+  "preterite": "initialed",
+  "reference": "initialed"
+ },
+ {
+  "verb": "initiate",
+  "stress": "final",
+  "preterite": "initiated",
+  "reference": "initiated"
+ },
+ {
+  "verb": "intercept",
+  "stress": "final",
+  "preterite": "intercepted",
+  "reference": "intercepted"
+ },
+ {
+  "verb": "interfere",
+  "stress": "final",
+  "preterite": "interfered",
+  "reference": "interfered"
+ },
+ {
+  "verb": "interlude",
+  "stress": "final",
+  "preterite": "interluded",
+  "reference": "interluded"
+ },
+ {
+  "verb": "intern",
+  "stress": "nonfinal",
+  "preterite": "interned",
+  "reference": "interned"
+ },
+ {
+  "verb": "intervene",
+  "stress": "final",
+  "preterite": "intervened",
+  "reference": "intervened"
+ },
+ {
+  "verb": "introduce",
+  "stress": "final",
+  "preterite": "introduced",
+  "reference": "introduced"
+ },
+ {
+  "verb": "invalid",
+  "stress": "nonfinal",
+  "preterite": "invalided",
+  "reference": "invalided"
+ },
+ {
+  "verb": "invite",
+  "stress": "final",
+  "preterite": "invited",
+  "reference": "invited"
+ },
+ {
+  "verb": "invoke",
+  "stress": "final",
+  "preterite": "invoked",
+  "reference": "invoked"
+ },
+ {
+  "verb": "issue",
+  "stress": "nonfinal",
+  "preterite": "issued",
+  "reference": "issued"
+ },
+ {
+  "verb": "jingle",
+  "stress": "nonfinal",
+  "preterite": "jingled",
+  "reference": "jingled"
+ },
+ {
+  "verb": "jinx",
+  "stress": "final",
+  "preterite": "jinxed",
+  "reference": "jinxed"
+ },
+ {
+  "verb": "jive",
+  "stress": "final",
+  "preterite": "jived",
+  "reference": "jived"
+ },
+ {
+  "verb": "job",
+  "stress": "final",
+  "preterite": "jobbed",
+  "reference": "jobbed"
+ },
+ {
+  "verb": "juggle",
+  "stress": "nonfinal",
+  "preterite": "juggled",
+  "reference": "juggled"
+ },
+ {
+  "verb": "jump",
+  "stress": "final",
+  "preterite": "jumped",
+  "reference": "jumped"
+ },
+ {
+  "verb": "justify",
+  "stress": "final",
+  "preterite": "justified",
+  "reference": "justified"
+ },
+ {
+  "verb": "kayak",
+  "stress": "nonfinal",
+  "preterite": "kayaked",
+  "reference": "kayaked"
+ },
+ {
+  "verb": "kern",
+  "stress": "final",
+  "preterite": "kerned",
+  "reference": "kerned"
+ },
+ {
+  "verb": "kitten",
+  "stress": "nonfinal",
+  "preterite": "kittened",
+  "reference": "kittened"
+ },
+ {
+  "verb": "knuckle",
+  "stress": "nonfinal",
+  "preterite": "knuckled",
+  "reference": "knuckled"
+ },
+ {
+  "verb": "ladder",
+  "stress": "nonfinal",
+  "preterite": "laddered",
+  "reference": "laddered"
+ },
+ {
+  "verb": "lag",
+  "stress": "final",
+  "preterite": "lagged",
+  "reference": "lagged"
+ },
+ {
+  "verb": "lament",
+  "stress": "final",
+  "preterite": "lamented",
+  "reference": "lamented"
+ },
+ {
+  "verb": "lance",
+  "stress": "final",
+  "preterite": "lanced",
+  "reference": "lanced"
+ },
+ {
+  "verb": "last",
+  "stress": "final",
+  "preterite": "lasted",
+  "reference": "lasted"
+ },
+ {
+  "verb": "latch",
+  "stress": "final",
+  "preterite": "latched",
+  "reference": "latched"
+ },
+ {
+  "verb": "launch",
+  "stress": "final",
+  "preterite": "launched",
+  "reference": "launched"
+ },
+ {
+  "verb": "leak",
+  "stress": "final",
+  "preterite": "leaked",
+  "reference": "leaked"
+ },
+ {
+  "verb": "learn",
+  "stress": "final",
+  "preterite": "learned",
+  "reference": "learned"
+ },
+ {
+  "verb": "legislate",
+  "stress": "final",
+  "preterite": "legislated",
+  "reference": "legislated"
+ },
+ {
+  "verb": "legitimate",
+  "stress": "nonfinal",
+  "preterite": "legitimated",
+  "reference": "legitimated"
+ },
+ {
+  "verb": "levant",
+  "stress": "final",
+  "preterite": "levanted",
+  "reference": "levanted"
+ },
+ {
+  "verb": "leverage",
+  "stress": "nonfinal",
+  "preterite": "leveraged",
+  "reference": "leveraged"
+ },
+ {
+  "verb": "libel",
+  "stress": "nonfinal",
+  "preterite": "libeled",
+  "reference": "libeled"
+ },
+ {
+  "verb": "lick",
+  "stress": "final",
+  "preterite": "licked",
+  "reference": "licked"
+ },
+ {
+  "verb": "limit",
+  "stress": "nonfinal",
+  "preterite": "limited",
+  "reference": "limited"
+ },
+ {
+  "verb": "line",
+  "stress": "final",
+  "preterite": "lined",
+  "reference": "lined"
+ },
+ {
+  "verb": "load",
+  "stress": "final",
+  "preterite": "loaded",
+  "reference": "loaded"
+ },
+ {
+  "verb": "loft",
+  "stress": "final",
+  "preterite": "lofted",
+  "reference": "lofted"
+ },
+ {
+  "verb": "log",
+  "stress": "final",
+  "preterite": "logged",
+  "reference": "logged"
+ },
+ {
+  "verb": "loom",
+  "stress": "final",
+  "preterite": "loomed",
+  "reference": "loomed"
+ },
+ {
+  "verb": "loot",
+  "stress": "final",
+  "preterite": "looted",
+  "reference": "looted"
+ },
+ {
+  "verb": "lord",
+  "stress": "final",
+  "preterite": "lorded",
+  "reference": "lorded"
+ },
+ {
+  "verb": "lounge",
+  "stress": "final",
+  "preterite": "lounged",
+  "reference": "lounged"
+ },
+ {
+  "verb": "love",
+  "stress": "final",
+  "preterite": "loved",
+  "reference": "loved"
+ },
+ {
+  "verb": "lunch",
+  "stress": "final",
+  "preterite": "lunched",
+  "reference": "lunched"
+ },
+ {
+  "verb": "lynch",
+  "stress": "final",
+  "preterite": "lynched",
+  "reference": "lynched"
+ },
+ {
+  "verb": "mail",
+  "stress": "final",
+  "preterite": "mailed",
+  "reference": "mailed"
+ },
+ {
+  "verb": "major",
+  "stress": "nonfinal",
+  "preterite": "majored",
+  "reference": "majored"
+ },
+ {
+  "verb": "man",
+  "stress": "final",
+  "preterite": "manned",
+  "reference": "manned"
+ },
+ {
+  "verb": "manipulate",
+  "stress": "final",
+  "preterite": "manipulated",
+  "reference": "manipulated"
+ },
+ {
+  "verb": "market",
+  "stress": "nonfinal",
+  "preterite": "marketed",
+  "reference": "marketed"
+ },
+ {
+  "verb": "mellow",
+  "stress": "nonfinal",
+  "preterite": "mellowed",
+  "reference": "mellowed"
+ },
+ {
+  "verb": "memorize",
+  "stress": "final",
+  "preterite": "memorized",
+  "reference": "memorized"
+ },
+ {
+  "verb": "mess",
+  "stress": "final",
+  "preterite": "messed",
+  "reference": "messed"
+ },
+ {
+  "verb": "mill",
+  "stress": "final",
+  "preterite": "milled",
+  "reference": "milled"
+ },
+ {
+  "verb": "minimize",
+  "stress": "final",
+  "preterite": "minimized",
+  "reference": "minimized"
+ },
+ {
+  "verb": "mirror",
+  "stress": "nonfinal",
+  "preterite": "mirrored",
+  "reference": "mirrored"
+ },
+ {
+  "verb": "mismatch",
+  "stress": "final",
+  "preterite": "mismatched",
+  "reference": "mismatched"
+ },
+ {
+  "verb": "miss",
+  "stress": "final",
+  "preterite": "missed",
+  "reference": "missed"
+ },
+ {
+  "verb": "mitigate",
+  "stress": "final",
+  "preterite": "mitigated",
+  "reference": "mitigated"
+ },
+ {
+  "verb": "mobilize",
+  "stress": "final",
+  "preterite": "mobilized",
+  "reference": "mobilized"
+ },
+ {
+  "verb": "model",
+  "stress": "nonfinal",
+  "preterite": "modeled",
+  "reference": "modeled"
+ },
+ {
+  "verb": "moderate",
+  "stress": "nonfinal",
+  "preterite": "moderated",
+  "reference": "moderated"
+ },
+ {
+  "verb": "modify",
+  "stress": "final",
+  "preterite": "modified",
+  "reference": "modified"
+ },
+ {
+  "verb": "moon",
+  "stress": "final",
+  "preterite": "mooned",
+  "reference": "mooned"
+ },
+ {
+  "verb": "morph",
+  "stress": "final",
+  "preterite": "morphed",
+  "reference": "morphed"
+ },
+ {
+  "verb": "motorbike",
+  "stress": "final",
+  "preterite": "motorbiked",
+  "reference": "motorbiked"
+ },
+ {
+  "verb": "mouse",
+  "stress": "final",
+  "preterite": "moused",
+  "reference": "moused"
+ },
+ {
+  "verb": "mouth",
+  "stress": "final",
+  "preterite": "mouthed",
+  "reference": "mouthed"
+ },
+ {
+  "verb": "mow",
+  "stress": "final",
+  "preterite": "mowed",
+  "reference": "mowed"
+ },
+ {
+  "verb": "mug",
+  "stress": "final",
+  "preterite": "mugged",
+  "reference": "mugged"
+ },
+ {
+  "verb": "multiply",
+  "stress": "final",
+  "preterite": "multiplied",
+  "reference": "multiplied"
+ },
+ {
+  "verb": "nab",
+  "stress": "final",
+  "preterite": "nabbed",
+  "reference": "nabbed"
+ },
+ {
+  "verb": "nail",
+  "stress": "final",
+  "preterite": "nailed",
+  "reference": "nailed"
+ },
+ {
+  "verb": "name",
+  "stress": "final",
+  "preterite": "named",
+  "reference": "named"
+ },
+ {
+  "verb": "nap",
+  "stress": "final",
+  "preterite": "napped",
+  "reference": "napped"
+ },
+ {
+  "verb": "neutralize",
+  "stress": "final",
+  "preterite": "neutralized",
+  "reference": "neutralized"
+ },
+ {
+  "verb": "nickel",
+  "stress": "nonfinal",
+  "preterite": "nickeled",
+  "reference": "nickeled"
+ },
+ {
+  "verb": "nominate",
+  "stress": "nonfinal",
+  "preterite": "nominated",
+  "reference": "nominated"
+ },
+ {
+  "verb": "normalize",
+  "stress": "final",
+  "preterite": "normalized",
+  "reference": "normalized"
+ },
+ {
+  "verb": "notice",
+  "stress": "nonfinal",
+  "preterite": "noticed",
+  "reference": "noticed"
+ },
+ {
+  "verb": "number",
+  "stress": "nonfinal",
+  "preterite": "numbered",
+  "reference": "numbered"
+ },
+ {
+  "verb": "nurse",
+  "stress": "final",
+  "preterite": "nursed",
+  "reference": "nursed"
+ },
+ {
+  "verb": "nut",
+  "stress": "final",
+  "preterite": "nutted",
+  "reference": "nutted"
+ },
+ {
+  "verb": "obscure",
+  "stress": "final",
+  "preterite": "obscured",
+  "reference": "obscured"
+ },
+ {
+  "verb": "officer",
+  "stress": "nonfinal",
+  "preterite": "officered",
+  "reference": "officered"
+ },
+ {
+  "verb": "operate",
+  "stress": "final",
+  "preterite": "operated",
+  "reference": "operated"
+ },
+ {
+  "verb": "oppose",
+  "stress": "final",
+  "preterite": "opposed",
+  "reference": "opposed"
+ },
+ {
+  "verb": "orphan",
+  "stress": "nonfinal",
+  "preterite": "orphaned",
+  "reference": "orphaned"
+ },
+ {
+  "verb": "overdose",
+  "stress": "final",
+  "preterite": "overdosed",
+  "reference": "overdosed"
+ },
+ {
+  "verb": "overhaul",
+  "stress": "final",
+  "preterite": "overhauled",
+  "reference": "overhauled"
+ },
+ {
+  "verb": "oyster",
+  "stress": "nonfinal",
+  "preterite": "oystered",
+  "reference": "oystered"
+ },
+ {
+  "verb": "pace",
+  "stress": "final",
+  "preterite": "paced",
+  "reference": "paced"
+ },
+ {
+  "verb": "pack",
+  "stress": "final",
+  "preterite": "packed",
+  "reference": "packed"
+ },
+ {
+  "verb": "pain",
+  "stress": "final",
+  "preterite": "pained",
+  "reference": "pained"
+ },
+ {
+  "verb": "pal",
+  "stress": "final",
+  "preterite": "palled",
+  "reference": "palled"
+ },
+ {
+  "verb": "palsy",
+  "stress": "nonfinal",
+  "preterite": "palsied",
+  "reference": "palsied"
+ },
+ {
+  "verb": "parade",
+  "stress": "final",
+  "preterite": "paraded",
+  "reference": "paraded"
+ },
+ {
+  "verb": "parcel",
+  "stress": "nonfinal",
+  "preterite": "parceled",
+  "reference": "parceled"
+ },
+ {
+  "verb": "parody",
+  "stress": "nonfinal",
+  "preterite": "parodied",
+  "reference": "parodied"
+ },
+ {
+  "verb": "parry",
+  "stress": "nonfinal",
+  "preterite": "parried",
+  "reference": "parried"
+ },
+ {
+  "verb": "participate",
+  "stress": "final",
+  "preterite": "participated",
+  "reference": "participated"
+ },
+ {
+  "verb": "pass",
+  "stress": "final",
+  "preterite": "passed",
+  "reference": "passed"
+ },
+ {
+  "verb": "paste",
+  "stress": "final",
+  "preterite": "pasted",
+  "reference": "pasted"
+ },
+ {
+  "verb": "paw",
+  "stress": "final",
+  "preterite": "pawed",
+  "reference": "pawed"
+ },
+ {
+  "verb": "pawn",
+  "stress": "final",
+  "preterite": "pawned",
+  "reference": "pawned"
+ },
+ {
+  "verb": "peer",
+  "stress": "final",
+  "preterite": "peered",
+  "reference": "peered"
+ },
+ {
+  "verb": "pension",
+  "stress": "nonfinal",
+  "preterite": "pensioned",
+  "reference": "pensioned"
+ },
+ {
+  "verb": "people",
+  "stress": "nonfinal",
+  "preterite": "peopled",
+  "reference": "peopled"
+ },
+ {
+  "verb": "perch",
+  "stress": "final",
+  "preterite": "perched",
+  "reference": "perched"
+ },
+ {
+  "verb": "perfect",
+  "stress": "final",
+  "preterite": "perfected",
+  "reference": "perfected"
+ },
+ {
+  "verb": "peroxide",
+  "stress": "final",
+  "preterite": "peroxided",
+  "reference": "peroxided"
+ },
+ {
+  "verb": "perpetuate",
+  "stress": "final",
+  "preterite": "perpetuated",
+  "reference": "perpetuated"
+ },
+ {
+  "verb": "persuade",
+  "stress": "final",
+  "preterite": "persuaded",
+  "reference": "persuaded"
+ },
+ {
+  "verb": "phase",
+  "stress": "final",
+  "preterite": "phased",
+  "reference": "phased"
+ },
+ {
+  "verb": "piece",
+  "stress": "final",
+  "preterite": "pieced",
+  "reference": "pieced"
+ },
+ {
+  "verb": "pig",
+  "stress": "final",
+  "preterite": "pigged",
+  "reference": "pigged"
+ },
+ {
+  "verb": "pinch",
+  "stress": "final",
+  "preterite": "pinched",
+  "reference": "pinched"
+ },
+ {
+  "verb": "pioneer",
+  "stress": "final",
+  "preterite": "pioneered",
+  "reference": "pioneered"
+ },
+ {
+  "verb": "place",
+  "stress": "final",
+  "preterite": "placed",
+  "reference": "placed"
+ },
+ {
+  "verb": "plane",
+  "stress": "final",
+  "preterite": "planed",
+  "reference": "planed"
+ },
+ {
+  "verb": "plot",
+  "stress": "final",
+  "preterite": "plotted",
+  "reference": "plotted"
+ },
+ {
+  "verb": "plume",
+  "stress": "final",
+  "preterite": "plumed",
+  "reference": "plumed"
+ },
+ {
+  "verb": "pocket",
+  "stress": "nonfinal",
+  "preterite": "pocketed",
+  "reference": "pocketed"
+ },
+ {
+  "verb": "poise",
+  "stress": "final",
+  "preterite": "poised",
+  "reference": "poised"
+ },
+ {
+  "verb": "polish",
+  "stress": "nonfinal",
+  "preterite": "polished",
+  "reference": "polished"
+ },
+ {
+  "verb": "port",
+  "stress": "final",
+  "preterite": "ported",
+  "reference": "ported"
+ },
+ {
+  "verb": "pose",
+  "stress": "final",
+  "preterite": "posed",
+  "reference": "posed"
+ },
+ {
+  "verb": "position",
+  "stress": "nonfinal",
+  "preterite": "positioned",
+  "reference": "positioned"
+ },
+ {
+  "verb": "pot",
+  "stress": "final",
+  "preterite": "potted",
+  "reference": "potted"
+ },
+ {
+  "verb": "praise",
+  "stress": "final",
+  "preterite": "praised",
+  "reference": "praised"
+ },
+ {
+  "verb": "prejudice",
+  "stress": "nonfinal",
+  "preterite": "prejudiced",
+  "reference": "prejudiced"
+ },
+ {
+  "verb": "price",
+  "stress": "final",
+  "preterite": "priced",
+  "reference": "priced"
+ },
+ {
+  "verb": "pride",
+  "stress": "final",
+  "preterite": "prided",
+  "reference": "prided"
+ },
+ {
+  "verb": "privilege",
+  "stress": "nonfinal",
+  "preterite": "privileged",
+  "reference": "privileged"
+ },
+ {
+  "verb": "prize",
+  "stress": "final",
+  "preterite": "prized",
+  "reference": "prized"
+ },
+ {
+  "verb": "profile",
+  "stress": "final",
+  "preterite": "profiled",
+  "reference": "profiled"
+ },
+ {
+  "verb": "program",
+  "stress": "final",
+  "preterite": "programmed",
+  "reference": "programmed"
+ },
+ {
+  "verb": "propel",
+  "stress": "final",
+  "preterite": "propelled",
+  "reference": "propelled"
+ },
+ {
+  "verb": "propose",
+  "stress": "final",
+  "preterite": "proposed",
+  "reference": "proposed"
+ },
+ {
+  "verb": "prosecute",
+  "stress": "final",
+  "preterite": "prosecuted",
+  "reference": "prosecuted"
+ },
+ {
+  "verb": "prove",
+  "stress": "final",
+  "preterite": "proved",
+  "reference": "proved"
+ },
+ {
+  "verb": "provoke",
+  "stress": "final",
+  "preterite": "provoked",
+  "reference": "provoked"
+ },
+ {
+  "verb": "pry",
+  "stress": "final",
+  "preterite": "pried",
+  "reference": "pried"
+ },
+ {
+  "verb": "psalm",
+  "stress": "final",
+  "preterite": "psalmed",
+  "reference": "psalmed"
+ },
+ {
+  "verb": "publish",
+  "stress": "nonfinal",
+  "preterite": "published",
+  "reference": "published"
+ },
+ {
+  "verb": "puddle",
+  "stress": "nonfinal",
+  "preterite": "puddled",
+  "reference": "puddled"
+ },
+ {
+  "verb": "pun",
+  "stress": "final",
+  "preterite": "punned",
+  "reference": "punned"
+ },
+ {
+  "verb": "punch",
+  "stress": "final",
+  "preterite": "punched",
+  "reference": "punched"
+ },
+ {
+  "verb": "puncture",
+  "stress": "nonfinal",
+  "preterite": "punctured",
+  "reference": "punctured"
+ },
+ {
+  "verb": "punish",
+  "stress": "nonfinal",
+  "preterite": "punished",
+  "reference": "punished"
+ },
+ {
+  "verb": "punt",
+  "stress": "final",
+  "preterite": "punted",
+  "reference": "punted"
+ },
+ {
+  "verb": "purge",
+  "stress": "final",
+  "preterite": "purged",
+  "reference": "purged"
+ },
+ {
+  "verb": "purify",
+  "stress": "final",
+  "preterite": "purified",
+  "reference": "purified"
+ },
+ {
+  "verb": "purple",
+  "stress": "nonfinal",
+  "preterite": "purpled",
+  "reference": "purpled"
+ },
+ {
+  "verb": "purpose",
+  "stress": "nonfinal",
+  "preterite": "purposed",
+  "reference": "purposed"
+ },
+ {
+  "verb": "pursue",
+  "stress": "final",
+  "preterite": "pursued",
+  "reference": "pursued"
+ },
+ {
+  "verb": "puzzle",
+  "stress": "nonfinal",
+  "preterite": "puzzled",
+  "reference": "puzzled"
+ },
+ {
+  "verb": "qualify",
+  "stress": "final",
+  "preterite": "qualified",
+  "reference": "qualified"
+ },
+ {
+  "verb": "quarantine",
+  "stress": "final",
+  "preterite": "quarantined",
+  "reference": "quarantined"
+ },
+ {
+  "verb": "quarterback",
+  "stress": "final",
+  "preterite": "quarterbacked",
+  "reference": "quarterbacked"
+ },
+ {
+  "verb": "queen",
+  "stress": "final",
+  "preterite": "queened",
+  "reference": "queened"
+ },
+ {
+  "verb": "queer",
+  "stress": "final",
+  "preterite": "queered",
+  "reference": "queered"
+ },
+ {
+  "verb": "quell",
+  "stress": "final",
+  "preterite": "quelled",
+  "reference": "quelled"
+ },
+ {
+  "verb": "quirk",
+  "stress": "final",
+  "preterite": "quirked",
+  "reference": "quirked"
+ },
+ {
+  "verb": "racket",
+  "stress": "nonfinal",
+  "preterite": "racketed",
+  "reference": "racketed"
+ },
+ {
+  "verb": "raft",
+  "stress": "final",
+  "preterite": "rafted",
+  "reference": "rafted"
+ },
+ {
+  "verb": "rage",
+  "stress": "final",
+  "preterite": "raged",
+  "reference": "raged"
+ },
+ {
+  "verb": "raid",
+  "stress": "final",
+  "preterite": "raided",
+  "reference": "raided"
+ },
+ {
+  "verb": "railroad",
+  "stress": "final",
+  "preterite": "railroaded",
+  "reference": "railroaded"
+ },
+ {
+  "verb": "raise",
+  "stress": "final",
+  "preterite": "raised",
+  "reference": "raised"
+ },
+ {
+  "verb": "ram",
+  "stress": "final",
+  "preterite": "rammed",
+  "reference": "rammed"
+ },
+ {
+  "verb": "range",
+  "stress": "final",
+  "preterite": "ranged",
+  "reference": "ranged"
+ },
+ {
+  "verb": "rate",
+  "stress": "final",
+  "preterite": "rated",
+  "reference": "rated"
+ },
+ {
+  "verb": "rattle",
+  "stress": "nonfinal",
+  "preterite": "rattled",
+  "reference": "rattled"
+ },
+ {
+  "verb": "razor",
+  "stress": "nonfinal",
+  "preterite": "razored",
+  "reference": "razored"
+ },
+ {
+  "verb": "react",
+  "stress": "final",
+  "preterite": "reacted",
+  "reference": "reacted"
+ },
+ {
+  "verb": "realize",
+  "stress": "final",
+  "preterite": "realized",
+  "reference": "realized"
+ },
+ {
+  "verb": "rebate",
+  "stress": "final",
+  "preterite": "rebated",
+  "reference": "rebated"
+ },
+ {
+  "verb": "receive",
+  "stress": "final",
+  "preterite": "received",
+  "reference": "received"
+ },
+ {
+  "verb": "recite",
+  "stress": "final",
+  "preterite": "recited",
+  "reference": "recited"
+ },
+ {
+  "verb": "reclaim",
+  "stress": "final",
+  "preterite": "reclaimed",
+  "reference": "reclaimed"
+ },
+ {
+  "verb": "recognize",
+  "stress": "final",
+  "preterite": "recognized",
+  "reference": "recognized"
+ },
+ {
+  "verb": "reconcile",
+  "stress": "final",
+  "preterite": "reconciled",
+  "reference": "reconciled"
+ },
+ {
+  "verb": "record",
+  "stress": "final",
+  "preterite": "recorded",
+  "reference": "recorded"
+ },
+ {
+  "verb": "recount",
+  "stress": "final",
+  "preterite": "recounted",
+  "reference": "recounted"
+ },
+ {
+  "verb": "redefine",
+  "stress": "final",
+  "preterite": "redefined",
+  "reference": "redefined"
+ },
+ {
+  "verb": "redirect",
+  "stress": "final",
+  "preterite": "redirected",
+  "reference": "redirected"
+ },
+ {
+  "verb": "reef",
+  "stress": "final",
+  "preterite": "reefed",
+  "reference": "reefed"
+ },
+ {
+  "verb": "reel",
+  "stress": "final",
+  "preterite": "reeled",
+  "reference": "reeled"
+ },
+ {
+  "verb": "refine",
+  "stress": "final",
+  "preterite": "refined",
+  "reference": "refined"
+ },
+ {
+  "verb": "refute",
+  "stress": "final",
+  "preterite": "refuted",
+  "reference": "refuted"
+ },
+ {
+  "verb": "regenerate",
+  "stress": "final",
+  "preterite": "regenerated",
+  "reference": "regenerated"
+ },
+ {
+  "verb": "rehabilitate",
+  "stress": "final",
+  "preterite": "rehabilitated",
+  "reference": "rehabilitated"
+ },
+ {
+  "verb": "rein",
+  "stress": "final",
+  "preterite": "reined",
+  "reference": "reined"
+ },
+ {
+  "verb": "reissue",
+  "stress": "nonfinal",
+  "preterite": "reissued",
+  "reference": "reissued"
+ },
+ {
+  "verb": "reject",
+  "stress": "final",
+  "preterite": "rejected",
+  "reference": "rejected"
+ },
+ {
+  "verb": "rejoice",
+  "stress": "final",
+  "preterite": "rejoiced",
+  "reference": "rejoiced"
+ },
+ {
+  "verb": "relay",
+  "stress": "final",
+  "preterite": "relayed",
+  "reference": "relayed"
+ },
+ {
+  "verb": "remain",
+  "stress": "final",
+  "preterite": "remained",
+  "reference": "remained"
+ },
+ {
+  "verb": "remainder",
+  "stress": "nonfinal",
+  "preterite": "remaindered",
+  "reference": "remaindered"
+ },
+ {
+  "verb": "remit",
+  "stress": "final",
+  "preterite": "remitted",
+  "reference": "remitted"
+ },
+ {
+  "verb": "remove",
+  "stress": "final",
+  "preterite": "removed",
+  "reference": "removed"
+ },
+ {
+  "verb": "rename",
+  "stress": "final",
+  "preterite": "renamed",
+  "reference": "renamed"
+ },
+ {
+  "verb": "rendezvous",
+  "stress": "final",
+  "preterite": "rendezvoused",
+  "reference": "rendezvoused"
+ },
+ {
+  "verb": "repair",
+  "stress": "final",
+  "preterite": "repaired",
+  "reference": "repaired"
+ },
+ {
+  "verb": "repeat",
+  "stress": "final",
+  "preterite": "repeated",
+  "reference": "repeated"
+ },
+ {
+  "verb": "repel",
+  "stress": "final",
+  "preterite": "repelled",
+  "reference": "repelled"
+ },
+ {
+  "verb": "report",
+  "stress": "final",
+  "preterite": "reported",
+  "reference": "reported"
+ },
+ {
+  "verb": "request",
+  "stress": "final",
+  "preterite": "requested",
+  "reference": "requested"
+ },
+ {
+  "verb": "rescue",
+  "stress": "nonfinal",
+  "preterite": "rescued",
+  "reference": "rescued"
+ },
+ {
+  "verb": "resolve",
+  "stress": "final",
+  "preterite": "resolved",
+  "reference": "resolved"
+ },
+ {
+  "verb": "result",
+  "stress": "final",
+  "preterite": "resulted",
+  "reference": "resulted"
+ },
+ {
+  "verb": "retaliate",
+  "stress": "final",
+  "preterite": "retaliated",
+  "reference": "retaliated"
+ },
+ {
+  "verb": "retard",
+  "stress": "final",
+  "preterite": "retarded",
+  "reference": "retarded"
+ },
+ {
+  "verb": "reveal",
+  "stress": "final",
+  "preterite": "revealed",
+  "reference": "revealed"
+ },
+ {
+  "verb": "revel",
+  "stress": "nonfinal",
+  "preterite": "reveled",
+  "reference": "reveled"
+ },
+ {
+  "verb": "rhyme",
+  "stress": "final",
+  "preterite": "rhymed",
+  "reference": "rhymed"
+ },
+ {
+  "verb": "rib",
+  "stress": "final",
+  "preterite": "ribbed",
+  "reference": "ribbed"
+ },
+ {
+  "verb": "riddle",
+  "stress": "nonfinal",
+  "preterite": "riddled",
+  "reference": "riddled"
+ },
+ {
+  "verb": "rifle",
+  "stress": "nonfinal",
+  "preterite": "rifled",
+  "reference": "rifled"
+ },
+ {
+  "verb": "ring",
+  "stress": "final",
+  "preterite": "ringed",
+  "reference": "ringed"
+ },
+ {
+  "verb": "roast",
+  "stress": "final",
+  "preterite": "roasted",
+  "reference": "roasted"
+ },
+ {
+  "verb": "rocket",
+  "stress": "nonfinal",
+  "preterite": "rocketed",
+  "reference": "rocketed"
+ },
+ {
+  "verb": "roost",
+  "stress": "final",
+  "preterite": "roosted",
+  "reference": "roosted"
+ },
+ {
+  "verb": "rope",
+  "stress": "final",
+  "preterite": "roped",
+  "reference": "roped"
+ },
+ {
+  "verb": "rotate",
+  "stress": "final",
+  "preterite": "rotated",
+  "reference": "rotated"
+ },
+ {
+  "verb": "route",
+  "stress": "final",
+  "preterite": "routed",
+  "reference": "routed"
+ },
+ {
+  "verb": "rub",
+  "stress": "final",
+  "preterite": "rubbed",
+  "reference": "rubbed"
+ },
+ {
+  "verb": "sandwich",
+  "stress": "nonfinal",
+  "preterite": "sandwiched",
+  "reference": "sandwiched"
+ },
+ {
+  "verb": "satisfy",
+  "stress": "final",
+  "preterite": "satisfied",
+  "reference": "satisfied"
+ },
+ {
+  "verb": "saw",
+  "stress": "final",
+  "preterite": "sawed",
+  "reference": "sawed"
+ },
+ {
+  "verb": "scale",
+  "stress": "final",
+  "preterite": "scaled",
+  "reference": "scaled"
+ },
+ {
+  "verb": "schedule",
+  "stress": "nonfinal",
+  "preterite": "scheduled",
+  "reference": "scheduled"
+ },
+ {
+  "verb": "scourge",
+  "stress": "final",
+  "preterite": "scourged",
+  "reference": "scourged"
+ },
+ {
+  "verb": "screw",
+  "stress": "final",
+  "preterite": "screwed",
+  "reference": "screwed"
+ },
+ {
+  "verb": "search",
+  "stress": "final",
+  "preterite": "searched",
+  "reference": "searched"
+ },
+ {
+  "verb": "season",
+  "stress": "nonfinal",
+  "preterite": "seasoned",
+  "reference": "seasoned"
+ },
+ {
+  "verb": "seat",
+  "stress": "final",
+  "preterite": "seated",
+  "reference": "seated"
+ },
+ {
+  "verb": "second",
+  "stress": "nonfinal",
+  "preterite": "seconded",
+  "reference": "seconded"
+ },
+ {
+  "verb": "service",
+  "stress": "nonfinal",
+  "preterite": "serviced",
+  "reference": "serviced"
+ },
+ {
+  "verb": "settle",
+  "stress": "nonfinal",
+  "preterite": "settled",
+  "reference": "settled"
+ },
+ {
+  "verb": "sew",
+  "stress": "final",
+  "preterite": "sewed",
+  "reference": "sewed"
+ },
+ {
+  "verb": "shag",
+  "stress": "final",
+  "preterite": "shagged",
+  "reference": "shagged"
+ },
+ {
+  "verb": "shallow",
+  "stress": "nonfinal",
+  "preterite": "shallowed",
+  "reference": "shallowed"
+ },
+ {
+  "verb": "shape",
+  "stress": "final",
+  "preterite": "shaped",
+  "reference": "shaped"
+ },
+ {
+  "verb": "shark",
+  "stress": "final",
+  "preterite": "sharked",
+  "reference": "sharked"
+ },
+ {
+  "verb": "shave",
+  "stress": "final",
+  "preterite": "shaved",
+  "reference": "shaved"
+ },
+ {
+  "verb": "sheet",
+  "stress": "final",
+  "preterite": "sheeted",
+  "reference": "sheeted"
+ },
+ {
+  "verb": "shelter",
+  "stress": "nonfinal",
+  "preterite": "sheltered",
+  "reference": "sheltered"
+ },
+ {
+  "verb": "shield",
+  "stress": "final",
+  "preterite": "shielded",
+  "reference": "shielded"
+ },
+ {
+  "verb": "shiver",
+  "stress": "nonfinal",
+  "preterite": "shivered",
+  "reference": "shivered"
+ },
+ {
+  "verb": "shop",
+  "stress": "final",
+  "preterite": "shopped",
+  "reference": "shopped"
+ },
+ {
+  "verb": "shout",
+  "stress": "final",
+  "preterite": "shouted",
+  "reference": "shouted"
+ },
+ {
+  "verb": "shove",
+  "stress": "final",
+  "preterite": "shoved",
+  "reference": "shoved"
+ },
+ {
+  "verb": "shower",
+  "stress": "nonfinal",
+  "preterite": "showered",
+  "reference": "showered"
+ },
+ {
+  "verb": "shred",
+  "stress": "final",
+  "preterite": "shredded",
+  "reference": "shredded"
+ },
+ {
+  "verb": "shun",
+  "stress": "final",
+  "preterite": "shunned",
+  "reference": "shunned"
+ },
+ {
+  "verb": "shutter",
+  "stress": "nonfinal",
+  "preterite": "shuttered",
+  "reference": "shuttered"
+ },
+ {
+  "verb": "sic",
+  "stress": "final",
+  "preterite": "sicced",
+  "reference": "sicced"
+ },
+ {
+  "verb": "side",
+  "stress": "final",
+  "preterite": "sided",
+  "reference": "sided"
+ },
+ {
+  "verb": "sip",
+  "stress": "final",
+  "preterite": "sipped",
+  "reference": "sipped"
+ },
+ {
+  "verb": "size",
+  "stress": "final",
+  "preterite": "sized",
+  "reference": "sized"
+ },
+ {
+  "verb": "skate",
+  "stress": "final",
+  "preterite": "skated",
+  "reference": "skated"
+ },
+ {
+  "verb": "skid",
+  "stress": "final",
+  "preterite": "skidded",
+  "reference": "skidded"
+ },
+ {
+  "verb": "skirmish",
+  "stress": "nonfinal",
+  "preterite": "skirmished",
+  "reference": "skirmished"
+ },
+ {
+  "verb": "slag",
+  "stress": "final",
+  "preterite": "slagged",
+  "reference": "slagged"
+ },
+ {
+  "verb": "slang",
+  "stress": "final",
+  "preterite": "slanged",
+  "reference": "slanged"
+ },
+ {
+  "verb": "slate",
+  "stress": "final",
+  "preterite": "slated",
+  "reference": "slated"
+ },
+ {
+  "verb": "slick",
+  "stress": "final",
+  "preterite": "slicked",
+  "reference": "slicked"
+ },
+ {
+  "verb": "slope",
+  "stress": "final",
+  "preterite": "sloped",
+  "reference": "sloped"
+ },
+ {
+  "verb": "slot",
+  "stress": "final",
+  "preterite": "slotted",
+  "reference": "slotted"
+ },
+ {
+  "verb": "smile",
+  "stress": "final",
+  "preterite": "smiled",
+  "reference": "smiled"
+ },
+ {
+  "verb": "smoke",
+  "stress": "final",
+  "preterite": "smoked",
+  "reference": "smoked"
+ },
+ {
+  "verb": "smooth",
+  "stress": "final",
+  "preterite": "smoothed",
+  "reference": "smoothed"
+ },
+ {
+  "verb": "snag",
+  "stress": "final",
+  "preterite": "snagged",
+  "reference": "snagged"
+ },
+ {
+  "verb": "snail",
+  "stress": "final",
+  "preterite": "snailed",
+  "reference": "snailed"
+ },
+ {
+  "verb": "snort",
+  "stress": "final",
+  "preterite": "snorted",
+  "reference": "snorted"
+ },
+ {
+  "verb": "snowboard",
+  "stress": "final",
+  "preterite": "snowboarded",
+  "reference": "snowboarded"
+ },
+ {
+  "verb": "sole",
+  "stress": "final",
+  "preterite": "soled",
+  "reference": "soled"
+ },
+ {
+  "verb": "sound",
+  "stress": "final",
+  "preterite": "sounded",
+  "reference": "sounded"
+ },
+ {
+  "verb": "soup",
+  "stress": "final",
+  "preterite": "souped",
+  "reference": "souped"
+ },
+ {
+  "verb": "source",
+  "stress": "final",
+  "preterite": "sourced",
+  "reference": "sourced"
+ },
+ {
+  "verb": "spank",
+  "stress": "final",
+  "preterite": "spanked",
+  "reference": "spanked"
+ },
+ {
+  "verb": "spar",
+  "stress": "final",
+  "preterite": "sparred",
+  "reference": "sparred"
+ },
+ {
+  "verb": "spare",
+  "stress": "final",
+  "preterite": "spared",
+  "reference": "spared"
+ },
+ {
+  "verb": "spear",
+  "stress": "final",
+  "preterite": "speared",
+  "reference": "speared"
+ },
+ {
+  "verb": "spice",
+  "stress": "final",
+  "preterite": "spiced",
+  "reference": "spiced"
+ },
+ {
+  "verb": "spill",
+  "stress": "final",
+  "preterite": "spilled",
+  "reference": "spilled"
+ },
+ {
+  "verb": "spit",
+  "stress": "final",
+  "preterite": "spitted",
+  "reference": "spitted"
+ },
+ {
+  "verb": "splinter",
+  "stress": "nonfinal",
+  "preterite": "splintered",
+  "reference": "splintered"
+ },
+ {
+  "verb": "spoil",
+  "stress": "final",
+  "preterite": "spoiled",
+  "reference": "spoiled"
+ },
+ {
+  "verb": "spree",
+  "stress": "final",
+  "preterite": "spreed",
+  "reference": "spreed"
+ },
+ {
+  "verb": "sprint",
+  "stress": "final",
+  "preterite": "sprinted",
+  "reference": "sprinted"
+ },
+ {
+  "verb": "squash",
+  "stress": "final",
+  "preterite": "squashed",
+  "reference": "squashed"
+ },
+ {
+  "verb": "squeeze",
+  "stress": "final",
+  "preterite": "squeezed",
+  "reference": "squeezed"
+ },
+ {
+  "verb": "stabilize",
+  "stress": "final",
+  "preterite": "stabilized",
+  "reference": "stabilized"
+ },
+ {
+  "verb": "stain",
+  "stress": "final",
+  "preterite": "stained",
+  "reference": "stained"
+ },
+ {
+  "verb": "stale",
+  "stress": "final",
+  "preterite": "staled",
+  "reference": "staled"
+ },
+ {
+  "verb": "stalemate",
+  "stress": "final",
+  "preterite": "stalemated",
+  "reference": "stalemated"
+ },
+ {
+  "verb": "stalk",
+  "stress": "final",
+  "preterite": "stalked",
+  "reference": "stalked"
+ },
+ {
+  "verb": "stave",
+  "stress": "final",
+  "preterite": "staved",
+  "reference": "staved"
+ },
+ {
+  "verb": "stir",
+  "stress": "final",
+  "preterite": "stirred",
+  "reference": "stirred"
+ },
+ {
+  "verb": "stock",
+  "stress": "final",
+  "preterite": "stocked",
+  "reference": "stocked"
+ },
+ {
+  "verb": "stool",
+  "stress": "final",
+  "preterite": "stooled",
+  "reference": "stooled"
+ },
+ {
+  "verb": "stopper",
+  "stress": "nonfinal",
+  "preterite": "stoppered",
+  "reference": "stoppered"
+ },
+ {
+  "verb": "storm",
+  "stress": "final",
+  "preterite": "stormed",
+  "reference": "stormed"
+ },
+ {
+  "verb": "stow",
+  "stress": "final",
+  "preterite": "stowed",
+  "reference": "stowed"
+ },
+ {
+  "verb": "strain",
+  "stress": "final",
+  "preterite": "strained",
+  "reference": "strained"
+ },
+ {
+  "verb": "strand",
+  "stress": "final",
+  "preterite": "stranded",
+  "reference": "stranded"
+ },
+ {
+  "verb": "streamline",
+  "stress": "final",
+  "preterite": "streamlined",
+  "reference": "streamlined"
+ },
+ {
+  "verb": "strip",
+  "stress": "final",
+  "preterite": "stripped",
+  "reference": "stripped"
+ },
+ {
+  "verb": "structure",
+  "stress": "nonfinal",
+  "preterite": "structured",
+  "reference": "structured"
+ },
+ {
+  "verb": "stud",
+  "stress": "final",
+  "preterite": "studded",
+  "reference": "studded"
+ },
+ {
+  "verb": "study",
+  "stress": "nonfinal",
+  "preterite": "studied",
+  "reference": "studied"
+ },
+ {
+  "verb": "stumble",
+  "stress": "nonfinal",
+  "preterite": "stumbled",
+  "reference": "stumbled"
+ },
+ {
+  "verb": "submarine",
+  "stress": "final",
+  "preterite": "submarined",
+  "reference": "submarined"
+ },
+ {
+  "verb": "suit",
+  "stress": "final",
+  "preterite": "suited",
+  "reference": "suited"
+ },
+ {
+  "verb": "sulfate",
+  "stress": "final",
+  "preterite": "sulfated",
+  "reference": "sulfated"
+ },
+ {
+  "verb": "summit",
+  "stress": "nonfinal",
+  "preterite": "summited",
+  "reference": "summited"
+ },
+ {
+  "verb": "summon",
+  "stress": "nonfinal",
+  "preterite": "summoned",
+  "reference": "summoned"
+ },
+ {
+  "verb": "supplement",
+  "stress": "nonfinal",
+  "preterite": "supplemented",
+  "reference": "supplemented"
+ },
+ {
+  "verb": "supply",
+  "stress": "final",
+  "preterite": "supplied",
+  "reference": "supplied"
+ },
+ {
+  "verb": "surge",
+  "stress": "final",
+  "preterite": "surged",
+  "reference": "surged"
+ },
+ {
+  "verb": "survive",
+  "stress": "final",
+  "preterite": "survived",
+  "reference": "survived"
+ },
+ {
+  "verb": "suture",
+  "stress": "nonfinal",
+  "preterite": "sutured",
+  "reference": "sutured"
+ },
+ {
+  "verb": "swell",
+  "stress": "final",
+  "preterite": "swelled",
+  "reference": "swelled"
+ },
+ {
+  "verb": "swipe",
+  "stress": "final",
+  "preterite": "swiped",
+  "reference": "swiped"
+ },
+ {
+  "verb": "swoop",
+  "stress": "final",
+  "preterite": "swooped",
+  "reference": "swooped"
+ },
+ {
+  "verb": "syringe",
+  "stress": "final",
+  "preterite": "syringed",
+  "reference": "syringed"
+ },
+ {
+  "verb": "table",
+  "stress": "nonfinal",
+  "preterite": "tabled",
+  "reference": "tabled"
+ },
+ {
+  "verb": "tack",
+  "stress": "final",
+  "preterite": "tacked",
+  "reference": "tacked"
+ },
+ {
+  "verb": "tailor",
+  "stress": "nonfinal",
+  "preterite": "tailored",
+  "reference": "tailored"
+ },
+ {
+  "verb": "tally",
+  "stress": "nonfinal",
+  "preterite": "tallied",
+  "reference": "tallied"
+ },
+ {
+  "verb": "tan",
+  "stress": "final",
+  "preterite": "tanned",
+  "reference": "tanned"
+ },
+ {
+  "verb": "tank",
+  "stress": "final",
+  "preterite": "tanked",
+  "reference": "tanked"
+ },
+ {
+  "verb": "tape",
+  "stress": "final",
+  "preterite": "taped",
+  "reference": "taped"
+ },
+ {
+  "verb": "task",
+  "stress": "final",
+  "preterite": "tasked",
+  "reference": "tasked"
+ },
+ {
+  "verb": "taste",
+  "stress": "final",
+  "preterite": "tasted",
+  "reference": "tasted"
+ },
+ {
+  "verb": "tease",
+  "stress": "final",
+  "preterite": "teased",
+  "reference": "teased"
+ },
+ {
+  "verb": "term",
+  "stress": "final",
+  "preterite": "termed",
+  "reference": "termed"
+ },
+ {
+  "verb": "thin",
+  "stress": "final",
+  "preterite": "thinned",
+  "reference": "thinned"
+ },
+ {
+  "verb": "thrill",
+  "stress": "final",
+  "preterite": "thrilled",
+  "reference": "thrilled"
+ },
+ {
+  "verb": "thrive",
+  "stress": "final",
+  "preterite": "thrived",
+  "reference": "thrived"
+ },
+ {
+  "verb": "thwart",
+  "stress": "final",
+  "preterite": "thwarted",
+  "reference": "thwarted"
+ },
+ {
+  "verb": "tie",
+  "stress": "final",
+  "preterite": "tied",
+  "reference": "tied"
+ },
+ {
+  "verb": "tin",
+  "stress": "final",
+  "preterite": "tinned",
+  "reference": "tinned"
+ },
+ {
+  "verb": "tinker",
+  "stress": "nonfinal",
+  "preterite": "tinkered",
+  "reference": "tinkered"
+ },
+ {
+  "verb": "tint",
+  "stress": "final",
+  "preterite": "tinted",
+  "reference": "tinted"
+ },
+ {
+  "verb": "tip",
+  "stress": "final",
+  "preterite": "tipped",
+  "reference": "tipped"
+ },
+ {
+  "verb": "toe",
+  "stress": "final",
+  "preterite": "toed",
+  "reference": "toed"
+ },
+ {
+  "verb": "tolerate",
+  "stress": "final",
+  "preterite": "tolerated",
+  "reference": "tolerated"
+ },
+ {
+  "verb": "tongue",
+  "stress": "final",
+  "preterite": "tongued",
+  "reference": "tongued"
+ },
+ {
+  "verb": "top",
+  "stress": "final",
+  "preterite": "topped",
+  "reference": "topped"
+ },
+ {
+  "verb": "torch",
+  "stress": "final",
+  "preterite": "torched",
+  "reference": "torched"
+ },
+ {
+  "verb": "total",
+  "stress": "nonfinal",
+  "preterite": "totaled",
+  "reference": "totaled"
+ },
+ {
+  "verb": "towel",
+  "stress": "nonfinal",
+  "preterite": "toweled",
+  "reference": "toweled"
+ },
+ {
+  "verb": "trademark",
+  "stress": "final",
+  "preterite": "trademarked",
+  "reference": "trademarked"
+ },
+ {
+  "verb": "transfer",
+  "stress": "final",
+  "preterite": "transferred",
+  "reference": "transferred"
+ },
+ {
+  "verb": "translate",
+  "stress": "final",
+  "preterite": "translated",
+  "reference": "translated"
+ },
+ {
+  "verb": "tree",
+  "stress": "final",
+  "preterite": "treed",
+  "reference": "treed"
+ },
+ {
+  "verb": "trek",
+  "stress": "final",
+  "preterite": "trekked",
+  "reference": "trekked"
+ },
+ {
+  "verb": "trip",
+  "stress": "final",
+  "preterite": "tripped",
+  "reference": "tripped"
+ },
+ {
+  "verb": "triple",
+  "stress": "nonfinal",
+  "preterite": "tripled",
+  "reference": "tripled"
+ },
+ {
+  "verb": "trot",
+  "stress": "final",
+  "preterite": "trotted",
+  "reference": "trotted"
+ },
+ {
+  "verb": "trouble",
+  "stress": "nonfinal",
+  "preterite": "troubled",
+  "reference": "troubled"
+ },
+ {
+  "verb": "truck",
+  "stress": "final",
+  "preterite": "trucked",
+  "reference": "trucked"
+ },
+ {
+  "verb": "trump",
+  "stress": "final",
+  "preterite": "trumped",
+  "reference": "trumped"
+ },
+ {
+  "verb": "tube",
+  "stress": "final",
+  "preterite": "tubed",
+  "reference": "tubed"
+ },
+ {
+  "verb": "tuck",
+  "stress": "final",
+  "preterite": "tucked",
+  "reference": "tucked"
+ },
+ {
+  "verb": "tumble",
+  "stress": "nonfinal",
+  "preterite": "tumbled",
+  "reference": "tumbled"
+ },
+ {
+  "verb": "tunnel",
+  "stress": "nonfinal",
+  "preterite": "tunneled",
+  "reference": "tunneled"
+ },
+ {
+  "verb": "tweak",
+  "stress": "final",
+  "preterite": "tweaked",
+  "reference": "tweaked"
+ },
+ {
+  "verb": "unleash",
+  "stress": "final",
+  "preterite": "unleashed",
+  "reference": "unleashed"
+ },
+ {
+  "verb": "uplift",
+  "stress": "nonfinal",
+  "preterite": "uplifted",
+  "reference": "uplifted"
+ },
+ {
+  "verb": "utilize",
+  "stress": "final",
+  "preterite": "utilized",
+  "reference": "utilized"
+ },
+ {
+  "verb": "vanish",
+  "stress": "nonfinal",
+  "preterite": "vanished",
+  "reference": "vanished"
+ },
+ {
+  "verb": "varnish",
+  "stress": "nonfinal",
+  "preterite": "varnished",
+  "reference": "varnished"
+ },
+ {
+  "verb": "veer",
+  "stress": "final",
+  "preterite": "veered",
+  "reference": "veered"
+ },
+ {
+  "verb": "veil",
+  "stress": "final",
+  "preterite": "veiled",
+  "reference": "veiled"
+ },
+ {
+  "verb": "vent",
+  "stress": "final",
+  "preterite": "vented",
+  "reference": "vented"
+ },
+ {
+  "verb": "verify",
+  "stress": "final",
+  "preterite": "verified",
+  "reference": "verified"
+ },
+ {
+  "verb": "vest",
+  "stress": "final",
+  "preterite": "vested",
+  "reference": "vested"
+ },
+ {
+  "verb": "vet",
+  "stress": "final",
+  "preterite": "vetted",
+  "reference": "vetted"
+ },
+ {
+  "verb": "voice",
+  "stress": "final",
+  "preterite": "voiced",
+  "reference": "voiced"
+ },
+ {
+  "verb": "volunteer",
+  "stress": "final",
+  "preterite": "volunteered",
+  "reference": "volunteered"
+ },
+ {
+  "verb": "vote",
+  "stress": "final",
+  "preterite": "voted",
+  "reference": "voted"
+ },
+ {
+  "verb": "vow",
+  "stress": "final",
+  "preterite": "vowed",
+  "reference": "vowed"
+ },
+ {
+  "verb": "voyage",
+  "stress": "nonfinal",
+  "preterite": "voyaged",
+  "reference": "voyaged"
+ },
+ {
+  "verb": "waive",
+  "stress": "final",
+  "preterite": "waived",
+  "reference": "waived"
+ },
+ {
+  "verb": "watch",
+  "stress": "final",
+  "preterite": "watched",
+  "reference": "watched"
+ },
+ {
+  "verb": "wave",
+  "stress": "final",
+  "preterite": "waved",
+  "reference": "waved"
+ },
+ {
+  "verb": "wedge",
+  "stress": "final",
+  "preterite": "wedged",
+  "reference": "wedged"
+ },
+ {
+  "verb": "welcome",
+  "stress": "nonfinal",
+  "preterite": "welcomed",
+  "reference": "welcomed"
+ },
+ {
+  "verb": "whale",
+  "stress": "final",
+  "preterite": "whaled",
+  "reference": "whaled"
+ },
+ {
+  "verb": "wheel",
+  "stress": "final",
+  "preterite": "wheeled",
+  "reference": "wheeled"
+ },
+ {
+  "verb": "whisper",
+  "stress": "nonfinal",
+  "preterite": "whispered",
+  "reference": "whispered"
+ },
+ {
+  "verb": "whoop",
+  "stress": "final",
+  "preterite": "whooped",
+  "reference": "whooped"
+ },
+ {
+  "verb": "widow",
+  "stress": "nonfinal",
+  "preterite": "widowed",
+  "reference": "widowed"
+ },
+ {
+  "verb": "wind",
+  "stress": "final",
+  "preterite": "winded",
+  "reference": "winded"
+ },
+ {
+  "verb": "wipe",
+  "stress": "final",
+  "preterite": "wiped",
+  "reference": "wiped"
+ },
+ {
+  "verb": "wire",
+  "stress": "nonfinal",
+  "preterite": "wired",
+  "reference": "wired"
+ },
+ {
+  "verb": "wobble",
+  "stress": "nonfinal",
+  "preterite": "wobbled",
+  "reference": "wobbled"
+ },
+ {
+  "verb": "work",
+  "stress": "final",
+  "preterite": "worked",
+  "reference": "worked"
+ },
+ {
+  "verb": "worry",
+  "stress": "nonfinal",
+  "preterite": "worried",
+  "reference": "worried"
+ },
+ {
+  "verb": "wow",
+  "stress": "final",
+  "preterite": "wowed",
+  "reference": "wowed"
+ },
+ {
+  "verb": "wrench",
+  "stress": "final",
+  "preterite": "wrenched",
+  "reference": "wrenched"
+ },
+ {
+  "verb": "wrestle",
+  "stress": "nonfinal",
+  "preterite": "wrestled",
+  "reference": "wrestled"
+ },
+ {
+  "verb": "wrinkle",
+  "stress": "nonfinal",
+  "preterite": "wrinkled",
+  "reference": "wrinkled"
+ },
+ {
+  "verb": "yak",
+  "stress": "final",
+  "preterite": "yakked",
+  "reference": "yakked"
+ },
+ {
+  "verb": "yell",
+  "stress": "final",
+  "preterite": "yelled",
+  "reference": "yelled"
+ },
+ {
+  "verb": "yellow",
+  "stress": "nonfinal",
+  "preterite": "yellowed",
+  "reference": "yellowed"
+ },
+ {
+  "verb": "zero",
+  "stress": "nonfinal",
+  "preterite": "zeroed",
+  "reference": "zeroed"
+ },
+ {
+  "verb": "zest",
+  "stress": "final",
+  "preterite": "zested",
+  "reference": "zested"
+ },
+ {
+  "verb": "zoom",
+  "stress": "final",
+  "preterite": "zoomed",
+  "reference": "zoomed"
+ },
+ {
+  "verb": "reread",
+  "stress": "final",
+  "preterite": "reread",
+  "reference": "reread"
+ },
+ {
+  "verb": "pay",
+  "stress": "final",
+  "preterite": "paid",
+  "reference": "paid"
+ },
+ {
+  "verb": "swing",
+  "stress": "final",
+  "preterite": "swung",
+  "reference": "swung"
+ },
+ {
+  "verb": "sell",
+  "stress": "final",
+  "preterite": "sold",
+  "reference": "sold"
+ },
+ {
+  "verb": "mislead",
+  "stress": "final",
+  "preterite": "misled",
+  "reference": "misled"
+ },
+ {
+  "verb": "rethink",
+  "stress": "final",
+  "preterite": "rethought",
+  "reference": "rethought"
+ },
+ {
+  "verb": "forget",
+  "stress": "final",
+  "preterite": "forgot",
+  "reference": "forgot"
+ },
+ {
+  "verb": "bind",
+  "stress": "final",
+  "preterite": "bound",
+  "reference": "bound"
+ },
+ {
+  "verb": "forecast",
+  "stress": "final",
+  "preterite": "forecast",
+  "reference": "forecast"
+ },
+ {
+  "verb": "have",
+  "stress": "final",
+  "preterite": "had",
+  "reference": "had"
+ },
+ {
+  "verb": "understand",
+  "stress": "final",
+  "preterite": "understood",
+  "reference": "understood"
+ },
+ {
+  "verb": "throw",
+  "stress": "final",
+  "preterite": "threw",
+  "reference": "threw"
+ },
+ {
+  "verb": "come",
+  "stress": "final",
+  "preterite": "came",
+  "reference": "came"
+ },
+ {
+  "verb": "swear",
+  "stress": "final",
+  "preterite": "swore",
+  "reference": "swore"
+ },
+ {
+  "verb": "telecast",
+  "stress": "final",
+  "preterite": "telecast",
+  "reference": "telecast"
+ },
+ {
+  "verb": "upset",
+  "stress": "final",
+  "preterite": "upset",
+  "reference": "upset"
+ },
+ {
+  "verb": "read",
+  "stress": "final",
+  "preterite": "read",
+  "reference": "read"
+ },
+ {
+  "verb": "shine",
+  "stress": "final",
+  "preterite": "shone",
+  "reference": "shone"
+ },
+ {
+  "verb": "overtake",
+  "stress": "final",
+  "preterite": "overtook",
+  "reference": "overtook"
+ },
+ {
+  "verb": "sting",
+  "stress": "final",
+  "preterite": "stung",
+  "reference": "stung"
+ },
+ {
+  "verb": "input",
+  "stress": "final",
+  "preterite": "input",
+  "reference": "input"
+ },
+ {
+  "verb": "blow",
+  "stress": "final",
+  "preterite": "blew",
+  "reference": "blew"
+ },
+ {
+  "verb": "quiz",
+  "stress": "final",
+  "preterite": "quizzed",
+  "reference": "quizzed"
+ },
+ {
+  "verb": "draw",
+  "stress": "final",
+  "preterite": "drew",
+  "reference": "drew"
+ },
+ {
+  "verb": "swim",
+  "stress": "final",
+  "preterite": "swam",
+  "reference": "swam"
+ },
+ {
+  "verb": "strive",
+  "stress": "final",
+  "preterite": "strove",
+  "reference": "strove"
+ },
+ {
+  "verb": "let",
+  "stress": "final",
+  "preterite": "let",
+  "reference": "let"
+ },
+ {
+  "verb": "fly",
+  "stress": "final",
+  "preterite": "flew",
+  "reference": "flew"
+ },
+ {
+  "verb": "buy",
+  "stress": "final",
+  "preterite": "bought",
+  "reference": "bought"
+ },
+ {
+  "verb": "send",
+  "stress": "final",
+  "preterite": "sent",
+  "reference": "sent"
+ },
+ {
+  "verb": "tread",
+  "stress": "final",
+  "preterite": "trod",
+  "reference": "trod"
+ },
+ {
+  "verb": "know",
+  "stress": "final",
+  "preterite": "knew",
+  "reference": "knew"
+ },
+ {
+  "verb": "shed",
+  "stress": "final",
+  "preterite": "shed",
+  "reference": "shed"
+ },
+ {
+  "verb": "withhold",
+  "stress": "final",
+  "preterite": "withheld",
+  "reference": "withheld"
+ }
+]

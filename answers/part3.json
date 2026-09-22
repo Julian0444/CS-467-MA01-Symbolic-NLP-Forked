@@ -1,0 +1,79 @@
+{
+ "vocab_size": 234375,
+ "within_k": {
+  "contarct": [
+   "contact",
+   "confact",
+   "contect",
+   "contort",
+   "contract"
+  ],
+  "negotate": [
+   "negotiate",
+   "cerotate",
+   "negate",
+   "neonate",
+   "notate",
+   "segolate",
+   "vegetate"
+  ],
+  "aggreement": [
+   "agreement",
+   "aggrievement"
+  ],
+  "recieve": [
+   "relieve",
+   "believe",
+   "reachieve",
+   "recarve",
+   "recede",
+   "receive",
+   "recidive",
+   "recipe",
+   "recite",
+   "recurve",
+   "redive",
+   "reeve",
+   "regive",
+   "relieved",
+   "reliever",
+   "relievo",
+   "relive",
+   "repiece",
+   "reprieve",
+   "rereeve",
+   "retrieve",
+   "revive"
+  ],
+  "seperate": [
+   "separate",
+   "sperate",
+   "asperate",
+   "deaerate",
+   "dejerate",
+   "depurate",
+   "desperate",
+   "epurate",
+   "federate",
+   "generate",
+   "imperate",
+   "operate",
+   "piperate",
+   "reoperate",
+   "reparate",
+   "selenate",
+   "separata",
+   "separates",
+   "septate",
+   "septenate",
+   "serenate",
+   "serrate",
+   "sewerage",
+   "spirate",
+   "suberate",
+   "temperate",
+   "tepetate",
+   "venerate"
+  ]
+ }
+}

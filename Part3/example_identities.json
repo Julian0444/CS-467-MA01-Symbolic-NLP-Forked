@@ -1,0 +1,16 @@
+{
+  "martin.thomas@enron.com": [
+    "a..martin@enron.com",
+    "martin.thomas@enron.com",
+    "thomas.martin@enron.com"
+  ],
+  "bob.hall@enron.com": [
+    "bob.hall@enron.com",
+    "m..hall@enron.com",
+    "m.hall@enron.com"
+  ],
+  "mike.roberts@enron.com": [
+    "a..roberts@enron.com",
+    "mike.roberts@enron.com"
+  ]
+}
