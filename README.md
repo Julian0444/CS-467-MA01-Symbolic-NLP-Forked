@@ -3,8 +3,7 @@
 A search engine for ~300 real corporate emails, built in four parts.
 
 The assignment specification is on Canvas:
-<!-- TODO: paste the Canvas assignment URL here before publishing -->
-[MA01 — Symbolic NLP](CANVAS_URL_HERE)
+[MA01 — Symbolic NLP](http.fix.later)
 
 ## Running the autograders
 
