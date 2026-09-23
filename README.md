@@ -3,7 +3,7 @@
 A search engine for ~300 real corporate emails, built in four parts.
 
 The assignment specification is on Canvas:
-[MA01 — Symbolic NLP](http.fix.later)
+[MA01 — Symbolic NLP](https://usfca.instructure.com/courses/1636732/assignments/7714195)
 
 ## Running the autograders
 
