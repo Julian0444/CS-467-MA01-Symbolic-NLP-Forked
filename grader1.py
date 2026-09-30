@@ -8,9 +8,22 @@ CS 467 — MA01 Part 1 autograder.
 Your final grade is computed on messages you have not seen.
 """
 
+from collections import Counter
 from pathlib import Path
 
 from _common import brief, Score, load_answers, load_student, parse_args, require_python
+
+
+def _fmt_counts(counter, limit=10):
+    """'U.S' ×3, 'e-mail', ... -- the most frequent first, capped at `limit`."""
+    if not counter:
+        return "(none)"
+    items = [repr(t) + (f" ×{n}" if n > 1 else "")
+             for t, n in counter.most_common(limit)]
+    if len(counter) > limit:
+        items.append(f"… (+{len(counter) - limit} more)")
+    return ", ".join(items)
+
 
 require_python()
 args = parse_args(default_data="corpus", default_answers="answers")
@@ -58,19 +71,30 @@ for doc_id in sorted(answers):
         score.check("find_doubled_words: with a doubling", False,
                     f"{doc_id}: raised {brief(exc)}")
 
-    # --- tokenize: count, then the opening slice so a wrong split is visible
+    # --- tokenize: which tokens differ (order ignored), then the opening
+    #     slice as a backstop for tokens that are right but out of order
     try:
         tokens = part1.tokenize(body)
-        score.check("tokenize: count", len(tokens) == expected["n_tokens"],
-                    f"{doc_id}: got {len(tokens)} tokens, "
-                    f"expected {expected['n_tokens']}")
+        if "token_counts" in expected:
+            got_c, want_c = Counter(tokens), Counter(expected["token_counts"])
+            extra, missing = got_c - want_c, want_c - got_c
+            n_diff = sum(extra.values()) + sum(missing.values())
+            score.check("tokenize: tokens", n_diff == 0,
+                        f"{doc_id}: {n_diff} token differences\n"
+                        f"          unexpected  {_fmt_counts(extra)}\n"
+                        f"          missing     {_fmt_counts(missing)}")
+        else:  # an answer key from before token_counts existed
+            score.check("tokenize: tokens", len(tokens) == expected["n_tokens"],
+                        f"{doc_id}: got {len(tokens)} tokens, "
+                        f"expected {expected['n_tokens']}")
+        want = expected["first_tokens"]
         score.check("tokenize: sequence",
-                    tokens[:25] == expected["first_tokens"],
+                    tokens[:len(want)] == want,
                     f"{doc_id}: first tokens differ\n"
                     f"          got      {tokens[:12]}\n"
-                    f"          expected {expected['first_tokens'][:12]}")
+                    f"          expected {want[:12]}")
     except Exception as exc:
-        score.check("tokenize: count", False, f"{doc_id}: raised {brief(exc)}")
+        score.check("tokenize: tokens", False, f"{doc_id}: raised {brief(exc)}")
         score.check("tokenize: sequence", False, f"{doc_id}: raised {brief(exc)}")
 
 score.report("Part 1 — Reading the mail")
