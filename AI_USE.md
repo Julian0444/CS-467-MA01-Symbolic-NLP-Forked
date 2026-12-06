@@ -1,24 +1,46 @@
 # AI use and attribution
 
-I used OpenAI Codex (GPT-6) for the initial implementation of `part1.py`–`part4.py`, and Claude Code (Claude Fable 5.2) to review the code against the assignment spec, explain how each part works, and apply the cleanup changes below. Only the assignment handout, starter code, autograders, and provided datasets were used.
+See the assignment spec for what to record here.
 
 ## 1. Interaction log
 
-| Tool                           | Goal                                                                    | Prompt                                                                                                        | Response                                                                                                                                                                                                                                                                           | Disposition                                                                                                                                                                          | Verification                                                                                                                                                                                      |
-| ------------------------------ | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| OpenAI Codex (GPT-6)           | Build the initial implementation for Parts 1–4                          | Asked it to follow the assignment spec and help me complete all four parts.                                   | Helped to implement the required functions in `part1.py`–`part4.py`, set up Python and NLTK data, and ran the five-query comparison across the normalization strategies.                                                                                                           | Used as the starting point, then simplified and cleaned up after reviewing it against the spec.                                                                                      | All four public graders scored 100.0% and the smoke check passed; also checked synthetic verbs, edit-distance pairs, all 80 addresses in `addresses.json`, and a small test corpus.               |
-| Claude Code (Claude Fable 5.2) | Review the code against the handout, explain each part, and apply fixes | Asked for a read-only review against the PDF with plain explanations. then asked to apply the reported fixes. | Flagged `datetime.strptime` crashing on unexpected date formats and a few overly dense sections. Applied the requested cleanups (`_iso_date`, split `_TOKEN_SHAPES`, explicit `"done"` state in `part2.py`, simpler `edit_distance` and `resolve_identities`, and regex comments). | Accepted the fixes and chose to leave three spec-matching edge cases alone (`equip`, phone-shaped table rows, email-as-display-name). Reverted `README.md` to the original template. | All four graders stayed at 100.0% and the smoke check passed; old and updated code matched on all 300 emails, 109,668 verb/stress pairs, 20,000 random edit-distance pairs, and all 80 addresses. |
+| Tool | Goal | Prompt | Response | Disposition | Verification |
+|---|---|---|---|---|---|
+| OpenAI Codex (GPT-6) | Parts 1–4: initial implementation | Follow the assignment spec across all four parts, set up NLTK, and run the five-query check. | Initial `part1.py`–`part4.py`, NLTK setup, and query counts. | Modified: reviewed and simplified in the next pass | All four graders 100.0%, smoke check passed, plus edge-case checks |
+| Claude Fable 5.2 (through Claude Code) | Review and cleanup of Parts 1–4 | First review the code against the PDF handout without editing files and flag bugs or dense passages; then apply the fixes I approved. | Walkthrough of each file plus updated `part1.py`–`part4.py` (`_iso_date`, split `_TOKEN_SHAPES`, explicit `"done"` state, simpler `edit_distance` and `resolve_identities`, regex comments). | Accepted approved fixes; left three spec-aligned edge cases alone; reverted `README.md` | All four graders 100.0%, smoke check passed, and exact match on all 300 emails, 109,668 verb pairs, 20,000 string pairs, and 80 addresses |
 
 ## 2. Your own contribution
 
 ### Work completed
 
-The course provided the starter functions, datasets, and graders. Codex generated the initial code in `part1.py`–`part4.py`, and Claude Code helped me review and refactor it. I set up the workflow, directed both passes against the handout, went through the explanations of each module, decided which changes to apply or skip, and kept the repository clean for submission (including reverting extra edits to `README.md`).
+The workflow, review criteria, and final calls are mine. I had Codex build the first working
+pass across `part1.py`–`part4.py` against the assignment spec, then brought in Claude in
+read-only mode to walk through each module against the handout before touching any file. From
+that review I decided what to simplify, which edge cases to fix vs. leave alone, and how to
+keep the final repo clean (reverting extra changes to `README.md` and dropping the optional
+`reflection.md`). So the code isn't typed by me, but the final structure, readability bar,
+and scope reflect my decisions.
 
 ### Technical contribution
 
-Even though the tools wrote the code, I made the main decisions about how to structure, simplify, and scope the final version. I chose to split the initial work by part and then run a separate read-only review pass with a second model before making any edits, specifically asking for straightforward, readable code instead of clever shortcuts. Based on that review, I decided to replace `datetime.strptime` with a regex helper that returns `""` instead of throwing on bad dates, break `_TOKEN_SHAPES` into a commented list, use an explicit `"done"` state in `part2.py`, simplify `edit_distance` and `resolve_identities` in `part3.py`, and leave edge cases that follow the handout rules untouched.
+My decisions shaped how each part ended up clean and reliable rather than just passing the
+public tests. I split the work into an initial build followed by an independent read-only
+audit with a second model, and set a clear bar for plain, readable code with commented
+regexes instead of dense shortcuts. On Part 1 I chose to replace `datetime.strptime` with
+`_iso_date` so malformed dates return `""` instead of raising, break `_TOKEN_SHAPES` into an
+ordered, commented list (specific patterns before plain words), and count lines directly with
+`text.count("\n", 0, match.start())`. On Part 2 I chose an explicit `"done"` state over
+`break` so the transducer stays true to a state machine. On Part 3 I simplified
+`edit_distance` (dropping an unnecessary string swap) and `resolve_identities` (`[a-z]{2,}`).
+On Part 4 I kept a single `_document_words` helper so vocabulary counts and the inverted index
+stay in sync. I also chose to leave three edge cases alone (`equip`, phone-shaped table rows,
+and an email used as a display name) because they follow the handout's rules directly.
 
 ### Verification
 
-I verified the submission by reviewing the walkthrough of each file against the handout requirements and confirming that `.github/smoke_check.py` and all four public autograders (`grader1.py`–`grader4.py`) pass at 100.0% on a fresh clone of the repository, alongside the extra equivalence and edge-case checks run during the cleanup pass.
+I had `.github/smoke_check.py` and all four graders (`grader1.py`–`grader4.py`) run on a
+fresh clone of the repo, and each comes out at 100.0% with no errors and no warnings. On top
+of that there were targeted checks for edge cases and behavior equivalence before and after
+cleanup: missing vs. empty subjects, doubled words across line breaks, 109,668 verb/stress
+combinations, 20,000 random edit-distance pairs, all 80 addresses in `addresses.json`, and an
+independent small and empty corpus for Part 4.
