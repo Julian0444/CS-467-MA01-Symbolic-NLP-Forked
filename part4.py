@@ -1,7 +1,7 @@
 """
 CS 467 — MA01 Part 4: Assembling the engine
 
-Complete the two functions marked TODO. See the assignment spec, Part 4.
+Index email bodies and compare how normalization affects the vocabulary.
 
 Check your work with:   python3 grader4.py
 """
@@ -61,16 +61,31 @@ def search(query, index, strategy, max_distance=0):
 
 
 # --------------------------------------------------------------------------
-# TODO — your work starts here
+# IMPLEMENTATION
 # --------------------------------------------------------------------------
+
+def _document_words(corpus_dir):
+    """Yield (doc_id, set of that document's alphabetic tokens)."""
+    for doc_id, body in load_corpus(corpus_dir).items():
+        # isalpha() skips punctuation, numbers, URLs and email addresses.
+        yield doc_id, {token for token in tokenize(body) if token.isalpha()}
+
 
 def vocabulary_reduction(corpus_dir):
     """Return {"none": N, "stem": N, "lemma": N}: distinct terms per strategy."""
-    # TODO: implement
-    raise NotImplementedError
+    vocabulary = set()
+    for _, words in _document_words(corpus_dir):
+        vocabulary.update(words)
+    return {
+        strategy: len({normalize(word, strategy) for word in vocabulary})
+        for strategy in STRATEGIES
+    }
 
 
 def build_index(corpus_dir, strategy):
     """Return an inverted index {normalized term: {doc_id, ...}}."""
-    # TODO: implement
-    raise NotImplementedError
+    index = defaultdict(set)
+    for doc_id, words in _document_words(corpus_dir):
+        for word in words:
+            index[normalize(word, strategy)].add(doc_id)
+    return dict(index)
